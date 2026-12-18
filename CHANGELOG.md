@@ -6,6 +6,9 @@ each set of decisions will be tagged so that users can pin a version.
 
 ## Unreleased
 
+- Age letters after B corrected (Q06): the odd/even rule continues (C = after 5th calendar
+  year, D = 6th...); the table stops at H, the last letter the manuals name. Q07 answered;
+  Q09 and Q10 closed without a decision.
 - The 2020 column now cites version 202 (13 November 2024), the version whose wording the
   column already follows (metal ring information 9, accuracy of date 9).
 - Q01-Q05 and Q11 answered from the EURING manuals (2000+ v116.1 and v117, 2020 v201 and

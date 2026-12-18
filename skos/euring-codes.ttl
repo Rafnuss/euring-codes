@@ -1234,7 +1234,7 @@
   skos:notation "B" ;
   skos:prefLabel "5th calendar year"@en ;
   skos:definition "5th calendar year."@en ;
-  skos:scopeNote "The manuals give B and continue 'C, D, E, F, G, H ... et seq.'; the list to Z is from the euring package and does not follow the manual's add-2 rule (Q06)."@en ;
+  skos:scopeNote "Odd codes: the year is known; even codes: 'after'. The manuals name C to H and then 'et seq.'."@en ;
   skos:altLabel "5th calendar year"@en ;
   skos:altLabel "5th calendar year"@en .
 
@@ -1242,225 +1242,64 @@
   skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
   skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
   skos:notation "C" ;
-  skos:prefLabel "6th calendar year"@en ;
-  skos:definition "6th calendar year."@en ;
-  skos:altLabel "6th calendar year"@en ;
-  skos:altLabel "6th calendar year"@en .
+  skos:prefLabel "after 5th calendar year"@en ;
+  skos:definition "After 5th calendar year."@en ;
+  skos:altLabel "after 5th calendar year"@en ;
+  skos:altLabel "after 5th calendar year"@en .
 
 <https://raphaelnussbaumer.com/euring-codes/age/D> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
   skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
   skos:notation "D" ;
-  skos:prefLabel "7th calendar year"@en ;
-  skos:definition "7th calendar year."@en ;
-  skos:altLabel "7th calendar year"@en ;
-  skos:altLabel "7th calendar year"@en .
+  skos:prefLabel "6th calendar year"@en ;
+  skos:definition "6th calendar year."@en ;
+  skos:altLabel "6th calendar year"@en ;
+  skos:altLabel "6th calendar year"@en .
 
 <https://raphaelnussbaumer.com/euring-codes/age/E> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
   skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
   skos:notation "E" ;
-  skos:prefLabel "8th calendar year"@en ;
-  skos:definition "8th calendar year."@en ;
-  skos:altLabel "8th calendar year"@en ;
-  skos:altLabel "8th calendar year"@en .
+  skos:prefLabel "after 6th calendar year"@en ;
+  skos:definition "After 6th calendar year."@en ;
+  skos:altLabel "after 6th calendar year"@en ;
+  skos:altLabel "after 6th calendar year"@en .
 
 <https://raphaelnussbaumer.com/euring-codes/age/F> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
   skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
   skos:notation "F" ;
-  skos:prefLabel "9th calendar year"@en ;
-  skos:definition "9th calendar year."@en ;
-  skos:altLabel "9th calendar year"@en ;
-  skos:altLabel "9th calendar year"@en .
+  skos:prefLabel "7th calendar year"@en ;
+  skos:definition "7th calendar year."@en ;
+  skos:altLabel "7th calendar year"@en ;
+  skos:altLabel "7th calendar year"@en .
 
 <https://raphaelnussbaumer.com/euring-codes/age/G> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
   skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
   skos:notation "G" ;
-  skos:prefLabel "10th calendar year"@en ;
-  skos:definition "10th calendar year."@en ;
-  skos:altLabel "10th calendar year"@en ;
-  skos:altLabel "10th calendar year"@en .
+  skos:prefLabel "after 7th calendar year"@en ;
+  skos:definition "After 7th calendar year."@en ;
+  skos:altLabel "after 7th calendar year"@en ;
+  skos:altLabel "after 7th calendar year"@en .
 
 <https://raphaelnussbaumer.com/euring-codes/age/H> a skos:Concept ;
   skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
   skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
   skos:notation "H" ;
-  skos:prefLabel "11th calendar year"@en ;
-  skos:definition "11th calendar year."@en ;
-  skos:altLabel "11th calendar year"@en ;
-  skos:altLabel "11th calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/I> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "I" ;
-  skos:prefLabel "12th calendar year"@en ;
-  skos:definition "12th calendar year."@en ;
-  skos:altLabel "12th calendar year"@en ;
-  skos:altLabel "12th calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/J> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "J" ;
-  skos:prefLabel "13th calendar year"@en ;
-  skos:definition "13th calendar year."@en ;
-  skos:altLabel "13th calendar year"@en ;
-  skos:altLabel "13th calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/K> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "K" ;
-  skos:prefLabel "14th calendar year"@en ;
-  skos:definition "14th calendar year."@en ;
-  skos:altLabel "14th calendar year"@en ;
-  skos:altLabel "14th calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/L> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "L" ;
-  skos:prefLabel "15th calendar year"@en ;
-  skos:definition "15th calendar year."@en ;
-  skos:altLabel "15th calendar year"@en ;
-  skos:altLabel "15th calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/M> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "M" ;
-  skos:prefLabel "16th calendar year"@en ;
-  skos:definition "16th calendar year."@en ;
-  skos:altLabel "16th calendar year"@en ;
-  skos:altLabel "16th calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/N> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "N" ;
-  skos:prefLabel "17th calendar year"@en ;
-  skos:definition "17th calendar year."@en ;
-  skos:altLabel "17th calendar year"@en ;
-  skos:altLabel "17th calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/O> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "O" ;
-  skos:prefLabel "18th calendar year"@en ;
-  skos:definition "18th calendar year."@en ;
-  skos:altLabel "18th calendar year"@en ;
-  skos:altLabel "18th calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/P> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "P" ;
-  skos:prefLabel "19th calendar year"@en ;
-  skos:definition "19th calendar year."@en ;
-  skos:altLabel "19th calendar year"@en ;
-  skos:altLabel "19th calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/Q> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "Q" ;
-  skos:prefLabel "20th calendar year"@en ;
-  skos:definition "20th calendar year."@en ;
-  skos:altLabel "20th calendar year"@en ;
-  skos:altLabel "20th calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/R> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "R" ;
-  skos:prefLabel "21st calendar year"@en ;
-  skos:definition "21st calendar year."@en ;
-  skos:altLabel "21st calendar year"@en ;
-  skos:altLabel "21st calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/S> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "S" ;
-  skos:prefLabel "22nd calendar year"@en ;
-  skos:definition "22nd calendar year."@en ;
-  skos:altLabel "22nd calendar year"@en ;
-  skos:altLabel "22nd calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/T> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "T" ;
-  skos:prefLabel "23rd calendar year"@en ;
-  skos:definition "23rd calendar year."@en ;
-  skos:altLabel "23rd calendar year"@en ;
-  skos:altLabel "23rd calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/U> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "U" ;
-  skos:prefLabel "24th calendar year"@en ;
-  skos:definition "24th calendar year."@en ;
-  skos:altLabel "24th calendar year"@en ;
-  skos:altLabel "24th calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/V> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "V" ;
-  skos:prefLabel "25th calendar year"@en ;
-  skos:definition "25th calendar year."@en ;
-  skos:altLabel "25th calendar year"@en ;
-  skos:altLabel "25th calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/W> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "W" ;
-  skos:prefLabel "26th calendar year"@en ;
-  skos:definition "26th calendar year."@en ;
-  skos:altLabel "26th calendar year"@en ;
-  skos:altLabel "26th calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/X> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "X" ;
-  skos:prefLabel "27th calendar year"@en ;
-  skos:definition "27th calendar year."@en ;
-  skos:altLabel "27th calendar year"@en ;
-  skos:altLabel "27th calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/Y> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "Y" ;
-  skos:prefLabel "28th calendar year"@en ;
-  skos:definition "28th calendar year."@en ;
-  skos:altLabel "28th calendar year"@en ;
-  skos:altLabel "28th calendar year"@en .
-
-<https://raphaelnussbaumer.com/euring-codes/age/Z> a skos:Concept ;
-  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/age> ;
-  skos:notation "Z" ;
-  skos:prefLabel "29th calendar year"@en ;
-  skos:definition "29th calendar year."@en ;
-  skos:altLabel "29th calendar year"@en ;
-  skos:altLabel "29th calendar year"@en .
+  skos:prefLabel "8th calendar year"@en ;
+  skos:definition "8th calendar year."@en ;
+  skos:scopeNote "Later letters continue 'et seq.' with the same odd/even rule; the 2000+ manual skips I."@en ;
+  skos:altLabel "8th calendar year"@en ;
+  skos:altLabel "8th calendar year"@en .
 
 <https://raphaelnussbaumer.com/euring-codes/age/euring_2000plus> a skos:Collection ;
   skos:prefLabel "Age in EURING Exchange Code 2000+, version 116.1 (du Feu et al. 2016)"@en ;
-  skos:member <https://raphaelnussbaumer.com/euring-codes/age/0>, <https://raphaelnussbaumer.com/euring-codes/age/1>, <https://raphaelnussbaumer.com/euring-codes/age/2>, <https://raphaelnussbaumer.com/euring-codes/age/3>, <https://raphaelnussbaumer.com/euring-codes/age/4>, <https://raphaelnussbaumer.com/euring-codes/age/5>, <https://raphaelnussbaumer.com/euring-codes/age/6>, <https://raphaelnussbaumer.com/euring-codes/age/7>, <https://raphaelnussbaumer.com/euring-codes/age/8>, <https://raphaelnussbaumer.com/euring-codes/age/9>, <https://raphaelnussbaumer.com/euring-codes/age/A>, <https://raphaelnussbaumer.com/euring-codes/age/B>, <https://raphaelnussbaumer.com/euring-codes/age/C>, <https://raphaelnussbaumer.com/euring-codes/age/D>, <https://raphaelnussbaumer.com/euring-codes/age/E>, <https://raphaelnussbaumer.com/euring-codes/age/F>, <https://raphaelnussbaumer.com/euring-codes/age/G>, <https://raphaelnussbaumer.com/euring-codes/age/H>, <https://raphaelnussbaumer.com/euring-codes/age/I>, <https://raphaelnussbaumer.com/euring-codes/age/J>, <https://raphaelnussbaumer.com/euring-codes/age/K>, <https://raphaelnussbaumer.com/euring-codes/age/L>, <https://raphaelnussbaumer.com/euring-codes/age/M>, <https://raphaelnussbaumer.com/euring-codes/age/N>, <https://raphaelnussbaumer.com/euring-codes/age/O>, <https://raphaelnussbaumer.com/euring-codes/age/P>, <https://raphaelnussbaumer.com/euring-codes/age/Q>, <https://raphaelnussbaumer.com/euring-codes/age/R>, <https://raphaelnussbaumer.com/euring-codes/age/S>, <https://raphaelnussbaumer.com/euring-codes/age/T>, <https://raphaelnussbaumer.com/euring-codes/age/U>, <https://raphaelnussbaumer.com/euring-codes/age/V>, <https://raphaelnussbaumer.com/euring-codes/age/W>, <https://raphaelnussbaumer.com/euring-codes/age/X>, <https://raphaelnussbaumer.com/euring-codes/age/Y>, <https://raphaelnussbaumer.com/euring-codes/age/Z> .
+  skos:member <https://raphaelnussbaumer.com/euring-codes/age/0>, <https://raphaelnussbaumer.com/euring-codes/age/1>, <https://raphaelnussbaumer.com/euring-codes/age/2>, <https://raphaelnussbaumer.com/euring-codes/age/3>, <https://raphaelnussbaumer.com/euring-codes/age/4>, <https://raphaelnussbaumer.com/euring-codes/age/5>, <https://raphaelnussbaumer.com/euring-codes/age/6>, <https://raphaelnussbaumer.com/euring-codes/age/7>, <https://raphaelnussbaumer.com/euring-codes/age/8>, <https://raphaelnussbaumer.com/euring-codes/age/9>, <https://raphaelnussbaumer.com/euring-codes/age/A>, <https://raphaelnussbaumer.com/euring-codes/age/B>, <https://raphaelnussbaumer.com/euring-codes/age/C>, <https://raphaelnussbaumer.com/euring-codes/age/D>, <https://raphaelnussbaumer.com/euring-codes/age/E>, <https://raphaelnussbaumer.com/euring-codes/age/F>, <https://raphaelnussbaumer.com/euring-codes/age/G>, <https://raphaelnussbaumer.com/euring-codes/age/H> .
 
 <https://raphaelnussbaumer.com/euring-codes/age/euring_2020> a skos:Collection ;
   skos:prefLabel "Age in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
-  skos:member <https://raphaelnussbaumer.com/euring-codes/age/0>, <https://raphaelnussbaumer.com/euring-codes/age/1>, <https://raphaelnussbaumer.com/euring-codes/age/2>, <https://raphaelnussbaumer.com/euring-codes/age/3>, <https://raphaelnussbaumer.com/euring-codes/age/4>, <https://raphaelnussbaumer.com/euring-codes/age/5>, <https://raphaelnussbaumer.com/euring-codes/age/6>, <https://raphaelnussbaumer.com/euring-codes/age/7>, <https://raphaelnussbaumer.com/euring-codes/age/8>, <https://raphaelnussbaumer.com/euring-codes/age/9>, <https://raphaelnussbaumer.com/euring-codes/age/A>, <https://raphaelnussbaumer.com/euring-codes/age/B>, <https://raphaelnussbaumer.com/euring-codes/age/C>, <https://raphaelnussbaumer.com/euring-codes/age/D>, <https://raphaelnussbaumer.com/euring-codes/age/E>, <https://raphaelnussbaumer.com/euring-codes/age/F>, <https://raphaelnussbaumer.com/euring-codes/age/G>, <https://raphaelnussbaumer.com/euring-codes/age/H>, <https://raphaelnussbaumer.com/euring-codes/age/I>, <https://raphaelnussbaumer.com/euring-codes/age/J>, <https://raphaelnussbaumer.com/euring-codes/age/K>, <https://raphaelnussbaumer.com/euring-codes/age/L>, <https://raphaelnussbaumer.com/euring-codes/age/M>, <https://raphaelnussbaumer.com/euring-codes/age/N>, <https://raphaelnussbaumer.com/euring-codes/age/O>, <https://raphaelnussbaumer.com/euring-codes/age/P>, <https://raphaelnussbaumer.com/euring-codes/age/Q>, <https://raphaelnussbaumer.com/euring-codes/age/R>, <https://raphaelnussbaumer.com/euring-codes/age/S>, <https://raphaelnussbaumer.com/euring-codes/age/T>, <https://raphaelnussbaumer.com/euring-codes/age/U>, <https://raphaelnussbaumer.com/euring-codes/age/V>, <https://raphaelnussbaumer.com/euring-codes/age/W>, <https://raphaelnussbaumer.com/euring-codes/age/X>, <https://raphaelnussbaumer.com/euring-codes/age/Y>, <https://raphaelnussbaumer.com/euring-codes/age/Z> .
+  skos:member <https://raphaelnussbaumer.com/euring-codes/age/0>, <https://raphaelnussbaumer.com/euring-codes/age/1>, <https://raphaelnussbaumer.com/euring-codes/age/2>, <https://raphaelnussbaumer.com/euring-codes/age/3>, <https://raphaelnussbaumer.com/euring-codes/age/4>, <https://raphaelnussbaumer.com/euring-codes/age/5>, <https://raphaelnussbaumer.com/euring-codes/age/6>, <https://raphaelnussbaumer.com/euring-codes/age/7>, <https://raphaelnussbaumer.com/euring-codes/age/8>, <https://raphaelnussbaumer.com/euring-codes/age/9>, <https://raphaelnussbaumer.com/euring-codes/age/A>, <https://raphaelnussbaumer.com/euring-codes/age/B>, <https://raphaelnussbaumer.com/euring-codes/age/C>, <https://raphaelnussbaumer.com/euring-codes/age/D>, <https://raphaelnussbaumer.com/euring-codes/age/E>, <https://raphaelnussbaumer.com/euring-codes/age/F>, <https://raphaelnussbaumer.com/euring-codes/age/G>, <https://raphaelnussbaumer.com/euring-codes/age/H> .
 
 <https://raphaelnussbaumer.com/euring-codes/status> a skos:ConceptScheme ;
   skos:prefLabel "Status"@en ;

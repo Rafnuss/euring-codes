@@ -78,8 +78,9 @@ def check():
             errors.append(f"{where}: unknown list {q['list']!r}")
         elif q["notation"] and q["notation"] not in {r["notation"] for r in codes.get(q["list"], [])}:
             errors.append(f"{where}: unknown code {q['notation']!r} in {q['list']!r}")
-        if q["status"] not in ("open", "answered") or (q["status"] == "answered") != bool(q["answer"]):
-            errors.append(f"{where}: status is open (no answer) or answered (with answer)")
+        if q["status"] not in ("open", "answered", "closed") or (q["status"] != "open") != bool(q["answer"]):
+            errors.append(f"{where}: status is open (no answer), answered (with the answer) "
+                          "or closed (not pursued, with the reason)")
     if errors:
         sys.exit("\n".join(errors))
     return meta, documents, lists, codes, questions
@@ -156,8 +157,8 @@ def questions_md(meta, lists, questions):
     out = [f"# Questions on the {meta['title']}", "",
            "Written by `build.py` from `questions.csv`: edit that file. When a question is answered,",
            "change the code lists, set `status` to `answered`, write the `answer`, and add the decision to",
-           "CHANGELOG.md.", ""]
-    for status, title in (("open", "Open"), ("answered", "Answered")):
+           "CHANGELOG.md. A question that will not be pursued is `closed`, with the reason in `answer`.", ""]
+    for status, title in (("open", "Open"), ("answered", "Answered"), ("closed", "Closed without a decision")):
         group = [q for q in questions if q["status"] == status]
         if not group:
             continue
@@ -175,7 +176,7 @@ def questions_md(meta, lists, questions):
                 if q["raised_by"]:
                     out.append(f"  *Raised by {q['raised_by']}.*")
                 if q["answer"]:
-                    out.append(f"  **Answer:** {q['answer']}")
+                    out.append(f"  **{'Answer' if status == 'answered' else 'Why closed'}:** {q['answer']}")
             out.append("")
     return "\n".join(out)
 

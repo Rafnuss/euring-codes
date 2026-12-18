@@ -10,28 +10,10 @@ notation,prefLabel,definition,scopeNote,status,proposed_by,euring_2000plus,eurin
 8,after 3rd calendar year,After 3rd calendar year.,,accepted,,after 3rd calendar year,after 3rd calendar year
 9,4th calendar year,4th calendar year.,,accepted,,4th calendar year,4th calendar year
 A,after 4th calendar year,After 4th calendar year.,,accepted,,after 4th calendar year,after 4th calendar year
-B,5th calendar year,5th calendar year.,"The manuals give B and continue 'C, D, E, F, G, H ... et seq.'; the list to Z is from the euring package and does not follow the manual's add-2 rule (Q06).",accepted,,5th calendar year,5th calendar year
-C,6th calendar year,6th calendar year.,,accepted,,6th calendar year,6th calendar year
-D,7th calendar year,7th calendar year.,,accepted,,7th calendar year,7th calendar year
-E,8th calendar year,8th calendar year.,,accepted,,8th calendar year,8th calendar year
-F,9th calendar year,9th calendar year.,,accepted,,9th calendar year,9th calendar year
-G,10th calendar year,10th calendar year.,,accepted,,10th calendar year,10th calendar year
-H,11th calendar year,11th calendar year.,,accepted,,11th calendar year,11th calendar year
-I,12th calendar year,12th calendar year.,,accepted,,12th calendar year,12th calendar year
-J,13th calendar year,13th calendar year.,,accepted,,13th calendar year,13th calendar year
-K,14th calendar year,14th calendar year.,,accepted,,14th calendar year,14th calendar year
-L,15th calendar year,15th calendar year.,,accepted,,15th calendar year,15th calendar year
-M,16th calendar year,16th calendar year.,,accepted,,16th calendar year,16th calendar year
-N,17th calendar year,17th calendar year.,,accepted,,17th calendar year,17th calendar year
-O,18th calendar year,18th calendar year.,,accepted,,18th calendar year,18th calendar year
-P,19th calendar year,19th calendar year.,,accepted,,19th calendar year,19th calendar year
-Q,20th calendar year,20th calendar year.,,accepted,,20th calendar year,20th calendar year
-R,21st calendar year,21st calendar year.,,accepted,,21st calendar year,21st calendar year
-S,22nd calendar year,22nd calendar year.,,accepted,,22nd calendar year,22nd calendar year
-T,23rd calendar year,23rd calendar year.,,accepted,,23rd calendar year,23rd calendar year
-U,24th calendar year,24th calendar year.,,accepted,,24th calendar year,24th calendar year
-V,25th calendar year,25th calendar year.,,accepted,,25th calendar year,25th calendar year
-W,26th calendar year,26th calendar year.,,accepted,,26th calendar year,26th calendar year
-X,27th calendar year,27th calendar year.,,accepted,,27th calendar year,27th calendar year
-Y,28th calendar year,28th calendar year.,,accepted,,28th calendar year,28th calendar year
-Z,29th calendar year,29th calendar year.,,accepted,,29th calendar year,29th calendar year
+B,5th calendar year,5th calendar year.,Odd codes: the year is known; even codes: 'after'. The manuals name C to H and then 'et seq.'.,accepted,,5th calendar year,5th calendar year
+C,after 5th calendar year,After 5th calendar year.,,accepted,,after 5th calendar year,after 5th calendar year
+D,6th calendar year,6th calendar year.,,accepted,,6th calendar year,6th calendar year
+E,after 6th calendar year,After 6th calendar year.,,accepted,,after 6th calendar year,after 6th calendar year
+F,7th calendar year,7th calendar year.,,accepted,,7th calendar year,7th calendar year
+G,after 7th calendar year,After 7th calendar year.,,accepted,,after 7th calendar year,after 7th calendar year
+H,8th calendar year,8th calendar year.,Later letters continue 'et seq.' with the same odd/even rule; the 2000+ manual skips I.,accepted,,8th calendar year,8th calendar year
