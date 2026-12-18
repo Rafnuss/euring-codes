@@ -1,0 +1,33 @@
+list,prefLabel,definition,field,scopeNote
+primary_identification_method,Primary identification method,Mark by which the bird is identified.,Primary Identification Method,"If a metal ring is present, the code is always A0."
+metal_ring_information,Metal ring information,What happened to the metal ring at this encounter.,Metal Ring Information,
+verification_of_metal_ring,Verification of the metal ring,Whether the scheme has verified the ring number.,Verification of the Metal Ring,
+other_marks_type,Other marks: type,First character of Other Marks Information: the kind of mark.,Other Marks Information (1st character),Special two-character values are in other_marks_special.
+other_marks_state,Other marks: state,Second character of Other Marks Information: what happened to the mark.,Other Marks Information (2nd character),
+other_marks_special,Other marks: special values,Two-character values of Other Marks Information that replace type and state.,Other Marks Information,
+manipulated,Manipulated,Whether the bird was handled in a way that may affect the record; use the first code that applies.,Manipulated,
+moved_before,Moved before the encounter,Whether the bird was moved before it was found.,Moved Before the Encounter,
+catching_method,Catching method,How the bird was caught.,Catching Method,
+catching_lures,Catching lures,Lure used to catch the bird.,Catching Lures,
+sex,Sex,"Sex of the bird, given as mentioned by the finder and as concluded by the scheme.","Sex Mentioned, Sex Concluded",
+sexing_method,Sexing method,How the sex was determined.,Sexing Method,
+age,Age,"Age in calendar years, judged from plumage.","Age Mentioned, Age Concluded",Odd codes: year of hatching known; even codes: at least that age. Every bird moves up by 2 on 1 January. Not the RSEA or SAFRING ages.
+status,Status,What a full-grown bird was doing.,Status,
+accuracy_of_pullus_age,Accuracy of pullus age,"Accuracy of the age of a pullus, in days.",Accuracy of Pullus Age,Codes 0-9 give the accuracy in plus or minus days.
+accuracy_of_date,Accuracy of date,Accuracy of the date of the encounter.,Accuracy of Date,
+accuracy_of_coordinates,Accuracy of co-ordinates,Radius within which the coordinates are accurate.,Accuracy of Co-ordinates,Two scales: numeric (all versions) and letters (2020 only).
+condition,Condition,State of the bird when found.,Condition,
+circumstances,Circumstances,How the bird was found or reported; the first digit gives the group.,Circumstances,"Groups: 0 found, 1 shot, 2 taken intentionally (including all captures by ringers), 3 pollution, 4 accidental human cause, 5 disease, 6 predation, 7 other natural causes, 8 identified by a mark other than the metal ring, 9 special. Codes 04, 05, 17, 18, 39 and 79 are unused."
+circumstances_presumed,Circumstances presumed,Whether the circumstances are certain or presumed.,Circumstances Presumed,
+euring_code_identifier,EURING code identifier,Version of the EURING code the record was written in.,EURING Code Identifier,
+state_of_wing_point,State of wing point,Condition of the wing tip when the wing was measured; empty means normal.,State of Wing Point,
+bill_method,Bill method,How the bill was measured.,Bill Method,
+tarsus_method,Tarsus method,How the tarsus was measured.,Tarsus Method,
+fat_score_method,Fat score method,Scale used for the fat score.,Fat Score Method,The manual gives a conversion table between the three. Kaiser (1993) has no method code.
+pectoral_muscle,Pectoral muscle,Shape of the pectoral muscle.,Pectoral Muscle,
+brood_patch,Brood patch,State of the brood patch.,Brood Patch,
+moult,Moult,Kind of moult seen.,Moult,
+plumage_code,Plumage code,Plumage of the bird. Digits 1-7 are for waders only (summer/winter scale).,Plumage Code,
+primary_moult,Primary moult score,"Score of one primary, written one character per feather from inner to outer.",Primary Moult,"Primary score = sum of the digits, with V and X counted as 0. Example: 555554321X (a finch)."
+alula,Alula,Old or new state of the alula feathers.,Alula,"In 2000+, three characters, smallest feather first (e.g. U10); see the questions."
+carpal_covert,Carpal covert,Old or new state of the carpal covert.,Carpal Covert,

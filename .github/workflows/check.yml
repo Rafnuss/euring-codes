@@ -1,0 +1,22 @@
+name: Check code lists
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install frictionless rdflib
+      - name: Sources consistent, generated files up to date
+        run: python build.py --check
+      - name: Frictionless
+        run: frictionless validate datapackage.json
+      - name: SKOS parses
+        run: python -c "import rdflib, glob; [rdflib.Graph().parse(p) for p in glob.glob('skos/*.ttl')]"

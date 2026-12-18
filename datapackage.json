@@ -1,0 +1,2189 @@
+{
+  "name": "euring-codes",
+  "title": "EURING codes (unofficial draft)",
+  "description": "The code tables of the EURING Exchange Code 2000+ and 2020, as CSV and SKOS, with the differences between versions and open questions. An unofficial demonstration of how the tables could be published; not endorsed by EURING.",
+  "resources": [
+    {
+      "name": "documents",
+      "path": "documents.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "date",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "id"
+        ]
+      }
+    },
+    {
+      "name": "lists",
+      "path": "lists.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "list",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string"
+          },
+          {
+            "name": "field",
+            "type": "string"
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "list"
+        ]
+      }
+    },
+    {
+      "name": "questions",
+      "path": "questions.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "list",
+            "type": "string"
+          },
+          {
+            "name": "notation",
+            "type": "string"
+          },
+          {
+            "name": "question",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "evidence",
+            "type": "string"
+          },
+          {
+            "name": "raised_by",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "answer",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "id"
+        ]
+      }
+    },
+    {
+      "name": "primary_identification_method",
+      "path": "codes/primary_identification_method.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "metal_ring_information",
+      "path": "codes/metal_ring_information.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "verification_of_metal_ring",
+      "path": "codes/verification_of_metal_ring.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "other_marks_type",
+      "path": "codes/other_marks_type.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "other_marks_state",
+      "path": "codes/other_marks_state.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "other_marks_special",
+      "path": "codes/other_marks_special.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "manipulated",
+      "path": "codes/manipulated.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "moved_before",
+      "path": "codes/moved_before.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "catching_method",
+      "path": "codes/catching_method.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "catching_lures",
+      "path": "codes/catching_lures.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "sex",
+      "path": "codes/sex.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "sexing_method",
+      "path": "codes/sexing_method.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "age",
+      "path": "codes/age.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "status",
+      "path": "codes/status.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "accuracy_of_pullus_age",
+      "path": "codes/accuracy_of_pullus_age.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "accuracy_of_date",
+      "path": "codes/accuracy_of_date.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "accuracy_of_coordinates",
+      "path": "codes/accuracy_of_coordinates.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "condition",
+      "path": "codes/condition.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "circumstances",
+      "path": "codes/circumstances.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "circumstances_presumed",
+      "path": "codes/circumstances_presumed.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "euring_code_identifier",
+      "path": "codes/euring_code_identifier.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "state_of_wing_point",
+      "path": "codes/state_of_wing_point.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "bill_method",
+      "path": "codes/bill_method.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "tarsus_method",
+      "path": "codes/tarsus_method.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "fat_score_method",
+      "path": "codes/fat_score_method.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "pectoral_muscle",
+      "path": "codes/pectoral_muscle.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "brood_patch",
+      "path": "codes/brood_patch.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "moult",
+      "path": "codes/moult.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "plumage_code",
+      "path": "codes/plumage_code.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "primary_moult",
+      "path": "codes/primary_moult.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "alula",
+      "path": "codes/alula.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    },
+    {
+      "name": "carpal_covert",
+      "path": "codes/carpal_covert.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "notation",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "prefLabel",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scopeNote",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "notation"
+        ]
+      }
+    }
+  ]
+}
