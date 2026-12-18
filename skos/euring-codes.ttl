@@ -121,7 +121,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/A0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/B0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/C0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/D0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/E0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/F0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/G0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/H0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/K0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/L0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/R0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/T0> .
 
 <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/euring_2020> a skos:Collection ;
-  skos:prefLabel "Primary identification method in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Primary identification method in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/A0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/B0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/C0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/D0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/E0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/F0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/G0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/H0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/K0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/L0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/R0>, <https://raphaelnussbaumer.com/euring-codes/primary_identification_method/T0> .
 
 <https://raphaelnussbaumer.com/euring-codes/metal_ring_information> a skos:ConceptScheme ;
@@ -207,7 +207,7 @@
   skos:notation "9" ;
   skos:prefLabel "no information"@en ;
   skos:definition "No information."@en ;
-  skos:scopeNote "In the 2020 tables (per the euring package), not in 2000+ v116.1."@en ;
+  skos:scopeNote "Added in 2020 v202 (13 Nov 2024); not in v201 or 2000+ (Q05)."@en ;
   skos:altLabel "no information"@en .
 
 <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/euring_2000plus> a skos:Collection ;
@@ -215,7 +215,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/0>, <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/1>, <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/2>, <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/3>, <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/4>, <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/5>, <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/6>, <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/7> .
 
 <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/euring_2020> a skos:Collection ;
-  skos:prefLabel "Metal ring information in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Metal ring information in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/0>, <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/1>, <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/2>, <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/3>, <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/4>, <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/5>, <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/6>, <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/7>, <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/9> .
 
 <https://raphaelnussbaumer.com/euring-codes/verification_of_metal_ring> a skos:ConceptScheme ;
@@ -255,7 +255,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/verification_of_metal_ring/0>, <https://raphaelnussbaumer.com/euring-codes/verification_of_metal_ring/1>, <https://raphaelnussbaumer.com/euring-codes/verification_of_metal_ring/9> .
 
 <https://raphaelnussbaumer.com/euring-codes/verification_of_metal_ring/euring_2020> a skos:Collection ;
-  skos:prefLabel "Verification of the metal ring in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Verification of the metal ring in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/verification_of_metal_ring/0>, <https://raphaelnussbaumer.com/euring-codes/verification_of_metal_ring/1>, <https://raphaelnussbaumer.com/euring-codes/verification_of_metal_ring/9> .
 
 <https://raphaelnussbaumer.com/euring-codes/other_marks_type> a skos:ConceptScheme ;
@@ -377,7 +377,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/other_marks_type/B>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/C>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/D>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/E>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/F>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/G>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/H>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/K>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/L>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/R>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/S>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/T> .
 
 <https://raphaelnussbaumer.com/euring-codes/other_marks_type/euring_2020> a skos:Collection ;
-  skos:prefLabel "Other marks: type in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Other marks: type in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/other_marks_type/B>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/C>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/D>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/E>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/F>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/G>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/H>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/K>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/L>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/R>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/S>, <https://raphaelnussbaumer.com/euring-codes/other_marks_type/T> .
 
 <https://raphaelnussbaumer.com/euring-codes/other_marks_state> a skos:ConceptScheme ;
@@ -435,7 +435,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/other_marks_state/B>, <https://raphaelnussbaumer.com/euring-codes/other_marks_state/C>, <https://raphaelnussbaumer.com/euring-codes/other_marks_state/D>, <https://raphaelnussbaumer.com/euring-codes/other_marks_state/E>, <https://raphaelnussbaumer.com/euring-codes/other_marks_state/-> .
 
 <https://raphaelnussbaumer.com/euring-codes/other_marks_state/euring_2020> a skos:Collection ;
-  skos:prefLabel "Other marks: state in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Other marks: state in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/other_marks_state/B>, <https://raphaelnussbaumer.com/euring-codes/other_marks_state/C>, <https://raphaelnussbaumer.com/euring-codes/other_marks_state/D>, <https://raphaelnussbaumer.com/euring-codes/other_marks_state/E>, <https://raphaelnussbaumer.com/euring-codes/other_marks_state/-> .
 
 <https://raphaelnussbaumer.com/euring-codes/other_marks_special> a skos:ConceptScheme ;
@@ -493,7 +493,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/other_marks_special/MM>, <https://raphaelnussbaumer.com/euring-codes/other_marks_special/OM>, <https://raphaelnussbaumer.com/euring-codes/other_marks_special/OP>, <https://raphaelnussbaumer.com/euring-codes/other_marks_special/OT>, <https://raphaelnussbaumer.com/euring-codes/other_marks_special/ZZ> .
 
 <https://raphaelnussbaumer.com/euring-codes/other_marks_special/euring_2020> a skos:Collection ;
-  skos:prefLabel "Other marks: special values in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Other marks: special values in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/other_marks_special/MM>, <https://raphaelnussbaumer.com/euring-codes/other_marks_special/OM>, <https://raphaelnussbaumer.com/euring-codes/other_marks_special/OP>, <https://raphaelnussbaumer.com/euring-codes/other_marks_special/OT>, <https://raphaelnussbaumer.com/euring-codes/other_marks_special/ZZ> .
 
 <https://raphaelnussbaumer.com/euring-codes/manipulated> a skos:ConceptScheme ;
@@ -605,7 +605,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/manipulated/H>, <https://raphaelnussbaumer.com/euring-codes/manipulated/K>, <https://raphaelnussbaumer.com/euring-codes/manipulated/C>, <https://raphaelnussbaumer.com/euring-codes/manipulated/F>, <https://raphaelnussbaumer.com/euring-codes/manipulated/T>, <https://raphaelnussbaumer.com/euring-codes/manipulated/M>, <https://raphaelnussbaumer.com/euring-codes/manipulated/R>, <https://raphaelnussbaumer.com/euring-codes/manipulated/E>, <https://raphaelnussbaumer.com/euring-codes/manipulated/P>, <https://raphaelnussbaumer.com/euring-codes/manipulated/N>, <https://raphaelnussbaumer.com/euring-codes/manipulated/U> .
 
 <https://raphaelnussbaumer.com/euring-codes/manipulated/euring_2020> a skos:Collection ;
-  skos:prefLabel "Manipulated in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Manipulated in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/manipulated/H>, <https://raphaelnussbaumer.com/euring-codes/manipulated/K>, <https://raphaelnussbaumer.com/euring-codes/manipulated/C>, <https://raphaelnussbaumer.com/euring-codes/manipulated/F>, <https://raphaelnussbaumer.com/euring-codes/manipulated/T>, <https://raphaelnussbaumer.com/euring-codes/manipulated/M>, <https://raphaelnussbaumer.com/euring-codes/manipulated/R>, <https://raphaelnussbaumer.com/euring-codes/manipulated/E>, <https://raphaelnussbaumer.com/euring-codes/manipulated/P>, <https://raphaelnussbaumer.com/euring-codes/manipulated/N>, <https://raphaelnussbaumer.com/euring-codes/manipulated/U> .
 
 <https://raphaelnussbaumer.com/euring-codes/moved_before> a skos:ConceptScheme ;
@@ -663,7 +663,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/moved_before/0>, <https://raphaelnussbaumer.com/euring-codes/moved_before/2>, <https://raphaelnussbaumer.com/euring-codes/moved_before/4>, <https://raphaelnussbaumer.com/euring-codes/moved_before/6>, <https://raphaelnussbaumer.com/euring-codes/moved_before/9> .
 
 <https://raphaelnussbaumer.com/euring-codes/moved_before/euring_2020> a skos:Collection ;
-  skos:prefLabel "Moved before the encounter in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Moved before the encounter in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/moved_before/0>, <https://raphaelnussbaumer.com/euring-codes/moved_before/2>, <https://raphaelnussbaumer.com/euring-codes/moved_before/4>, <https://raphaelnussbaumer.com/euring-codes/moved_before/6>, <https://raphaelnussbaumer.com/euring-codes/moved_before/9> .
 
 <https://raphaelnussbaumer.com/euring-codes/catching_method> a skos:ConceptScheme ;
@@ -856,7 +856,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/catching_method/->, <https://raphaelnussbaumer.com/euring-codes/catching_method/A>, <https://raphaelnussbaumer.com/euring-codes/catching_method/B>, <https://raphaelnussbaumer.com/euring-codes/catching_method/C>, <https://raphaelnussbaumer.com/euring-codes/catching_method/D>, <https://raphaelnussbaumer.com/euring-codes/catching_method/F>, <https://raphaelnussbaumer.com/euring-codes/catching_method/G>, <https://raphaelnussbaumer.com/euring-codes/catching_method/H>, <https://raphaelnussbaumer.com/euring-codes/catching_method/L>, <https://raphaelnussbaumer.com/euring-codes/catching_method/M>, <https://raphaelnussbaumer.com/euring-codes/catching_method/N>, <https://raphaelnussbaumer.com/euring-codes/catching_method/O>, <https://raphaelnussbaumer.com/euring-codes/catching_method/P>, <https://raphaelnussbaumer.com/euring-codes/catching_method/R>, <https://raphaelnussbaumer.com/euring-codes/catching_method/S>, <https://raphaelnussbaumer.com/euring-codes/catching_method/T>, <https://raphaelnussbaumer.com/euring-codes/catching_method/U>, <https://raphaelnussbaumer.com/euring-codes/catching_method/V>, <https://raphaelnussbaumer.com/euring-codes/catching_method/W>, <https://raphaelnussbaumer.com/euring-codes/catching_method/Z> .
 
 <https://raphaelnussbaumer.com/euring-codes/catching_method/euring_2020> a skos:Collection ;
-  skos:prefLabel "Catching method in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Catching method in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/catching_method/->, <https://raphaelnussbaumer.com/euring-codes/catching_method/A>, <https://raphaelnussbaumer.com/euring-codes/catching_method/B>, <https://raphaelnussbaumer.com/euring-codes/catching_method/C>, <https://raphaelnussbaumer.com/euring-codes/catching_method/D>, <https://raphaelnussbaumer.com/euring-codes/catching_method/F>, <https://raphaelnussbaumer.com/euring-codes/catching_method/G>, <https://raphaelnussbaumer.com/euring-codes/catching_method/H>, <https://raphaelnussbaumer.com/euring-codes/catching_method/L>, <https://raphaelnussbaumer.com/euring-codes/catching_method/M>, <https://raphaelnussbaumer.com/euring-codes/catching_method/N>, <https://raphaelnussbaumer.com/euring-codes/catching_method/O>, <https://raphaelnussbaumer.com/euring-codes/catching_method/P>, <https://raphaelnussbaumer.com/euring-codes/catching_method/R>, <https://raphaelnussbaumer.com/euring-codes/catching_method/S>, <https://raphaelnussbaumer.com/euring-codes/catching_method/T>, <https://raphaelnussbaumer.com/euring-codes/catching_method/U>, <https://raphaelnussbaumer.com/euring-codes/catching_method/V>, <https://raphaelnussbaumer.com/euring-codes/catching_method/W>, <https://raphaelnussbaumer.com/euring-codes/catching_method/Z> .
 
 <https://raphaelnussbaumer.com/euring-codes/catching_lures> a skos:ConceptScheme ;
@@ -977,7 +977,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/catching_lures/->, <https://raphaelnussbaumer.com/euring-codes/catching_lures/U>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/A>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/B>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/C>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/D>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/E>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/F>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/G>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/H>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/M>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/N> .
 
 <https://raphaelnussbaumer.com/euring-codes/catching_lures/euring_2020> a skos:Collection ;
-  skos:prefLabel "Catching lures in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Catching lures in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/catching_lures/->, <https://raphaelnussbaumer.com/euring-codes/catching_lures/U>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/A>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/B>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/C>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/D>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/E>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/F>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/G>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/H>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/M>, <https://raphaelnussbaumer.com/euring-codes/catching_lures/N> .
 
 <https://raphaelnussbaumer.com/euring-codes/sex> a skos:ConceptScheme ;
@@ -1017,7 +1017,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/sex/U>, <https://raphaelnussbaumer.com/euring-codes/sex/M>, <https://raphaelnussbaumer.com/euring-codes/sex/F> .
 
 <https://raphaelnussbaumer.com/euring-codes/sex/euring_2020> a skos:Collection ;
-  skos:prefLabel "Sex in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Sex in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/sex/U>, <https://raphaelnussbaumer.com/euring-codes/sex/M>, <https://raphaelnussbaumer.com/euring-codes/sex/F> .
 
 <https://raphaelnussbaumer.com/euring-codes/sexing_method> a skos:ConceptScheme ;
@@ -1120,7 +1120,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/sexing_method/A>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/B>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/C>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/D>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/E>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/L>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/P>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/S>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/T>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/U> .
 
 <https://raphaelnussbaumer.com/euring-codes/sexing_method/euring_2020> a skos:Collection ;
-  skos:prefLabel "Sexing method in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Sexing method in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/sexing_method/A>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/B>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/C>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/D>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/E>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/L>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/P>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/S>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/T>, <https://raphaelnussbaumer.com/euring-codes/sexing_method/U> .
 
 <https://raphaelnussbaumer.com/euring-codes/age> a skos:ConceptScheme ;
@@ -1234,7 +1234,7 @@
   skos:notation "B" ;
   skos:prefLabel "5th calendar year"@en ;
   skos:definition "5th calendar year."@en ;
-  skos:scopeNote "The 2000+ manual gives B and continues 'et seq.'; the list to Z is from the euring package."@en ;
+  skos:scopeNote "The manuals give B and continue 'C, D, E, F, G, H ... et seq.'; the list to Z is from the euring package and does not follow the manual's add-2 rule (Q06)."@en ;
   skos:altLabel "5th calendar year"@en ;
   skos:altLabel "5th calendar year"@en .
 
@@ -1459,7 +1459,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/age/0>, <https://raphaelnussbaumer.com/euring-codes/age/1>, <https://raphaelnussbaumer.com/euring-codes/age/2>, <https://raphaelnussbaumer.com/euring-codes/age/3>, <https://raphaelnussbaumer.com/euring-codes/age/4>, <https://raphaelnussbaumer.com/euring-codes/age/5>, <https://raphaelnussbaumer.com/euring-codes/age/6>, <https://raphaelnussbaumer.com/euring-codes/age/7>, <https://raphaelnussbaumer.com/euring-codes/age/8>, <https://raphaelnussbaumer.com/euring-codes/age/9>, <https://raphaelnussbaumer.com/euring-codes/age/A>, <https://raphaelnussbaumer.com/euring-codes/age/B>, <https://raphaelnussbaumer.com/euring-codes/age/C>, <https://raphaelnussbaumer.com/euring-codes/age/D>, <https://raphaelnussbaumer.com/euring-codes/age/E>, <https://raphaelnussbaumer.com/euring-codes/age/F>, <https://raphaelnussbaumer.com/euring-codes/age/G>, <https://raphaelnussbaumer.com/euring-codes/age/H>, <https://raphaelnussbaumer.com/euring-codes/age/I>, <https://raphaelnussbaumer.com/euring-codes/age/J>, <https://raphaelnussbaumer.com/euring-codes/age/K>, <https://raphaelnussbaumer.com/euring-codes/age/L>, <https://raphaelnussbaumer.com/euring-codes/age/M>, <https://raphaelnussbaumer.com/euring-codes/age/N>, <https://raphaelnussbaumer.com/euring-codes/age/O>, <https://raphaelnussbaumer.com/euring-codes/age/P>, <https://raphaelnussbaumer.com/euring-codes/age/Q>, <https://raphaelnussbaumer.com/euring-codes/age/R>, <https://raphaelnussbaumer.com/euring-codes/age/S>, <https://raphaelnussbaumer.com/euring-codes/age/T>, <https://raphaelnussbaumer.com/euring-codes/age/U>, <https://raphaelnussbaumer.com/euring-codes/age/V>, <https://raphaelnussbaumer.com/euring-codes/age/W>, <https://raphaelnussbaumer.com/euring-codes/age/X>, <https://raphaelnussbaumer.com/euring-codes/age/Y>, <https://raphaelnussbaumer.com/euring-codes/age/Z> .
 
 <https://raphaelnussbaumer.com/euring-codes/age/euring_2020> a skos:Collection ;
-  skos:prefLabel "Age in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Age in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/age/0>, <https://raphaelnussbaumer.com/euring-codes/age/1>, <https://raphaelnussbaumer.com/euring-codes/age/2>, <https://raphaelnussbaumer.com/euring-codes/age/3>, <https://raphaelnussbaumer.com/euring-codes/age/4>, <https://raphaelnussbaumer.com/euring-codes/age/5>, <https://raphaelnussbaumer.com/euring-codes/age/6>, <https://raphaelnussbaumer.com/euring-codes/age/7>, <https://raphaelnussbaumer.com/euring-codes/age/8>, <https://raphaelnussbaumer.com/euring-codes/age/9>, <https://raphaelnussbaumer.com/euring-codes/age/A>, <https://raphaelnussbaumer.com/euring-codes/age/B>, <https://raphaelnussbaumer.com/euring-codes/age/C>, <https://raphaelnussbaumer.com/euring-codes/age/D>, <https://raphaelnussbaumer.com/euring-codes/age/E>, <https://raphaelnussbaumer.com/euring-codes/age/F>, <https://raphaelnussbaumer.com/euring-codes/age/G>, <https://raphaelnussbaumer.com/euring-codes/age/H>, <https://raphaelnussbaumer.com/euring-codes/age/I>, <https://raphaelnussbaumer.com/euring-codes/age/J>, <https://raphaelnussbaumer.com/euring-codes/age/K>, <https://raphaelnussbaumer.com/euring-codes/age/L>, <https://raphaelnussbaumer.com/euring-codes/age/M>, <https://raphaelnussbaumer.com/euring-codes/age/N>, <https://raphaelnussbaumer.com/euring-codes/age/O>, <https://raphaelnussbaumer.com/euring-codes/age/P>, <https://raphaelnussbaumer.com/euring-codes/age/Q>, <https://raphaelnussbaumer.com/euring-codes/age/R>, <https://raphaelnussbaumer.com/euring-codes/age/S>, <https://raphaelnussbaumer.com/euring-codes/age/T>, <https://raphaelnussbaumer.com/euring-codes/age/U>, <https://raphaelnussbaumer.com/euring-codes/age/V>, <https://raphaelnussbaumer.com/euring-codes/age/W>, <https://raphaelnussbaumer.com/euring-codes/age/X>, <https://raphaelnussbaumer.com/euring-codes/age/Y>, <https://raphaelnussbaumer.com/euring-codes/age/Z> .
 
 <https://raphaelnussbaumer.com/euring-codes/status> a skos:ConceptScheme ;
@@ -1571,7 +1571,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/status/->, <https://raphaelnussbaumer.com/euring-codes/status/U>, <https://raphaelnussbaumer.com/euring-codes/status/N>, <https://raphaelnussbaumer.com/euring-codes/status/R>, <https://raphaelnussbaumer.com/euring-codes/status/K>, <https://raphaelnussbaumer.com/euring-codes/status/M>, <https://raphaelnussbaumer.com/euring-codes/status/T>, <https://raphaelnussbaumer.com/euring-codes/status/L>, <https://raphaelnussbaumer.com/euring-codes/status/W>, <https://raphaelnussbaumer.com/euring-codes/status/P>, <https://raphaelnussbaumer.com/euring-codes/status/S> .
 
 <https://raphaelnussbaumer.com/euring-codes/status/euring_2020> a skos:Collection ;
-  skos:prefLabel "Status in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Status in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/status/->, <https://raphaelnussbaumer.com/euring-codes/status/U>, <https://raphaelnussbaumer.com/euring-codes/status/N>, <https://raphaelnussbaumer.com/euring-codes/status/R>, <https://raphaelnussbaumer.com/euring-codes/status/K>, <https://raphaelnussbaumer.com/euring-codes/status/M>, <https://raphaelnussbaumer.com/euring-codes/status/T>, <https://raphaelnussbaumer.com/euring-codes/status/L>, <https://raphaelnussbaumer.com/euring-codes/status/W>, <https://raphaelnussbaumer.com/euring-codes/status/P>, <https://raphaelnussbaumer.com/euring-codes/status/S> .
 
 <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age> a skos:ConceptScheme ;
@@ -1693,7 +1693,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/->, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/0>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/1>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/2>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/3>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/4>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/5>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/6>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/7>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/8>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/9>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/U> .
 
 <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/euring_2020> a skos:Collection ;
-  skos:prefLabel "Accuracy of pullus age in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Accuracy of pullus age in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/->, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/0>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/1>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/2>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/3>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/4>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/5>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/6>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/7>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/8>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/9>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_pullus_age/U> .
 
 <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date> a skos:ConceptScheme ;
@@ -1788,7 +1788,7 @@
   skos:notation "9" ;
   skos:prefLabel "proxy date or accuracy unknown"@en ;
   skos:definition "The date is a proxy (2000+) or its accuracy is unknown (2020 tables)."@en ;
-  skos:scopeNote "Worded differently in the two versions; see the questions."@en ;
+  skos:scopeNote "2000+ and 2020 v201: the date is a proxy. 2020 v202 redefines 9 as accuracy unknown (Q04)."@en ;
   skos:altLabel "date is a proxy (ring issue date, report date, bird long dead)"@en ;
   skos:altLabel "accuracy unknown"@en .
 
@@ -1797,7 +1797,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/0>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/1>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/2>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/3>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/4>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/5>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/6>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/7>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/8>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/9> .
 
 <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/euring_2020> a skos:Collection ;
-  skos:prefLabel "Accuracy of date in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Accuracy of date in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/0>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/1>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/2>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/3>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/4>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/5>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/6>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/7>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/8>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_date/9> .
 
 <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates> a skos:ConceptScheme ;
@@ -1812,7 +1812,7 @@
   skos:notation "0" ;
   skos:prefLabel "given coordinates"@en ;
   skos:definition "Accurate to the given coordinates."@en ;
-  skos:scopeNote "The 2020 tables add 'radius 1 km', which is also letter G."@en ;
+  skos:scopeNote "In 2020, accurate to the given co-ordinates within a 1 km radius, the same as letter G. Letters N-Y are unassigned; for unknown accuracy use 9 or Z (Q03)."@en ;
   skos:altLabel "given coordinates"@en ;
   skos:altLabel "radius 1 km"@en .
 
@@ -2014,7 +2014,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/0>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/1>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/2>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/3>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/4>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/5>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/6>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/7>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/8>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/9> .
 
 <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/euring_2020> a skos:Collection ;
-  skos:prefLabel "Accuracy of co-ordinates in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Accuracy of co-ordinates in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/0>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/1>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/2>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/3>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/4>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/5>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/6>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/7>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/8>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/9>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/A>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/B>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/C>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/D>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/E>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/F>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/G>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/H>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/I>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/J>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/K>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/L>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/M>, <https://raphaelnussbaumer.com/euring-codes/accuracy_of_coordinates/Z> .
 
 <https://raphaelnussbaumer.com/euring-codes/condition> a skos:ConceptScheme ;
@@ -2117,7 +2117,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/condition/0>, <https://raphaelnussbaumer.com/euring-codes/condition/1>, <https://raphaelnussbaumer.com/euring-codes/condition/2>, <https://raphaelnussbaumer.com/euring-codes/condition/3>, <https://raphaelnussbaumer.com/euring-codes/condition/4>, <https://raphaelnussbaumer.com/euring-codes/condition/5>, <https://raphaelnussbaumer.com/euring-codes/condition/6>, <https://raphaelnussbaumer.com/euring-codes/condition/7>, <https://raphaelnussbaumer.com/euring-codes/condition/8>, <https://raphaelnussbaumer.com/euring-codes/condition/9> .
 
 <https://raphaelnussbaumer.com/euring-codes/condition/euring_2020> a skos:Collection ;
-  skos:prefLabel "Condition in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Condition in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/condition/0>, <https://raphaelnussbaumer.com/euring-codes/condition/1>, <https://raphaelnussbaumer.com/euring-codes/condition/2>, <https://raphaelnussbaumer.com/euring-codes/condition/3>, <https://raphaelnussbaumer.com/euring-codes/condition/4>, <https://raphaelnussbaumer.com/euring-codes/condition/5>, <https://raphaelnussbaumer.com/euring-codes/condition/6>, <https://raphaelnussbaumer.com/euring-codes/condition/7>, <https://raphaelnussbaumer.com/euring-codes/condition/8>, <https://raphaelnussbaumer.com/euring-codes/condition/9> .
 
 <https://raphaelnussbaumer.com/euring-codes/circumstances> a skos:ConceptScheme ;
@@ -2906,7 +2906,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/circumstances/00>, <https://raphaelnussbaumer.com/euring-codes/circumstances/01>, <https://raphaelnussbaumer.com/euring-codes/circumstances/02>, <https://raphaelnussbaumer.com/euring-codes/circumstances/03>, <https://raphaelnussbaumer.com/euring-codes/circumstances/06>, <https://raphaelnussbaumer.com/euring-codes/circumstances/07>, <https://raphaelnussbaumer.com/euring-codes/circumstances/08>, <https://raphaelnussbaumer.com/euring-codes/circumstances/09>, <https://raphaelnussbaumer.com/euring-codes/circumstances/10>, <https://raphaelnussbaumer.com/euring-codes/circumstances/11>, <https://raphaelnussbaumer.com/euring-codes/circumstances/12>, <https://raphaelnussbaumer.com/euring-codes/circumstances/13>, <https://raphaelnussbaumer.com/euring-codes/circumstances/14>, <https://raphaelnussbaumer.com/euring-codes/circumstances/15>, <https://raphaelnussbaumer.com/euring-codes/circumstances/16>, <https://raphaelnussbaumer.com/euring-codes/circumstances/19>, <https://raphaelnussbaumer.com/euring-codes/circumstances/20>, <https://raphaelnussbaumer.com/euring-codes/circumstances/21>, <https://raphaelnussbaumer.com/euring-codes/circumstances/22>, <https://raphaelnussbaumer.com/euring-codes/circumstances/23>, <https://raphaelnussbaumer.com/euring-codes/circumstances/24>, <https://raphaelnussbaumer.com/euring-codes/circumstances/25>, <https://raphaelnussbaumer.com/euring-codes/circumstances/26>, <https://raphaelnussbaumer.com/euring-codes/circumstances/27>, <https://raphaelnussbaumer.com/euring-codes/circumstances/28>, <https://raphaelnussbaumer.com/euring-codes/circumstances/29>, <https://raphaelnussbaumer.com/euring-codes/circumstances/30>, <https://raphaelnussbaumer.com/euring-codes/circumstances/31>, <https://raphaelnussbaumer.com/euring-codes/circumstances/32>, <https://raphaelnussbaumer.com/euring-codes/circumstances/33>, <https://raphaelnussbaumer.com/euring-codes/circumstances/34>, <https://raphaelnussbaumer.com/euring-codes/circumstances/35>, <https://raphaelnussbaumer.com/euring-codes/circumstances/36>, <https://raphaelnussbaumer.com/euring-codes/circumstances/37>, <https://raphaelnussbaumer.com/euring-codes/circumstances/38>, <https://raphaelnussbaumer.com/euring-codes/circumstances/40>, <https://raphaelnussbaumer.com/euring-codes/circumstances/41>, <https://raphaelnussbaumer.com/euring-codes/circumstances/42>, <https://raphaelnussbaumer.com/euring-codes/circumstances/43>, <https://raphaelnussbaumer.com/euring-codes/circumstances/44>, <https://raphaelnussbaumer.com/euring-codes/circumstances/45>, <https://raphaelnussbaumer.com/euring-codes/circumstances/46>, <https://raphaelnussbaumer.com/euring-codes/circumstances/47>, <https://raphaelnussbaumer.com/euring-codes/circumstances/48>, <https://raphaelnussbaumer.com/euring-codes/circumstances/49>, <https://raphaelnussbaumer.com/euring-codes/circumstances/50>, <https://raphaelnussbaumer.com/euring-codes/circumstances/51>, <https://raphaelnussbaumer.com/euring-codes/circumstances/52>, <https://raphaelnussbaumer.com/euring-codes/circumstances/53>, <https://raphaelnussbaumer.com/euring-codes/circumstances/54>, <https://raphaelnussbaumer.com/euring-codes/circumstances/55>, <https://raphaelnussbaumer.com/euring-codes/circumstances/56>, <https://raphaelnussbaumer.com/euring-codes/circumstances/57>, <https://raphaelnussbaumer.com/euring-codes/circumstances/58>, <https://raphaelnussbaumer.com/euring-codes/circumstances/59>, <https://raphaelnussbaumer.com/euring-codes/circumstances/60>, <https://raphaelnussbaumer.com/euring-codes/circumstances/61>, <https://raphaelnussbaumer.com/euring-codes/circumstances/62>, <https://raphaelnussbaumer.com/euring-codes/circumstances/63>, <https://raphaelnussbaumer.com/euring-codes/circumstances/64>, <https://raphaelnussbaumer.com/euring-codes/circumstances/65>, <https://raphaelnussbaumer.com/euring-codes/circumstances/66>, <https://raphaelnussbaumer.com/euring-codes/circumstances/67>, <https://raphaelnussbaumer.com/euring-codes/circumstances/68>, <https://raphaelnussbaumer.com/euring-codes/circumstances/69>, <https://raphaelnussbaumer.com/euring-codes/circumstances/70>, <https://raphaelnussbaumer.com/euring-codes/circumstances/71>, <https://raphaelnussbaumer.com/euring-codes/circumstances/72>, <https://raphaelnussbaumer.com/euring-codes/circumstances/73>, <https://raphaelnussbaumer.com/euring-codes/circumstances/74>, <https://raphaelnussbaumer.com/euring-codes/circumstances/75>, <https://raphaelnussbaumer.com/euring-codes/circumstances/76>, <https://raphaelnussbaumer.com/euring-codes/circumstances/77>, <https://raphaelnussbaumer.com/euring-codes/circumstances/78>, <https://raphaelnussbaumer.com/euring-codes/circumstances/80>, <https://raphaelnussbaumer.com/euring-codes/circumstances/81>, <https://raphaelnussbaumer.com/euring-codes/circumstances/82>, <https://raphaelnussbaumer.com/euring-codes/circumstances/83>, <https://raphaelnussbaumer.com/euring-codes/circumstances/84>, <https://raphaelnussbaumer.com/euring-codes/circumstances/85>, <https://raphaelnussbaumer.com/euring-codes/circumstances/86>, <https://raphaelnussbaumer.com/euring-codes/circumstances/87>, <https://raphaelnussbaumer.com/euring-codes/circumstances/88>, <https://raphaelnussbaumer.com/euring-codes/circumstances/89>, <https://raphaelnussbaumer.com/euring-codes/circumstances/91>, <https://raphaelnussbaumer.com/euring-codes/circumstances/99> .
 
 <https://raphaelnussbaumer.com/euring-codes/circumstances/euring_2020> a skos:Collection ;
-  skos:prefLabel "Circumstances in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Circumstances in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/circumstances/00>, <https://raphaelnussbaumer.com/euring-codes/circumstances/01>, <https://raphaelnussbaumer.com/euring-codes/circumstances/02>, <https://raphaelnussbaumer.com/euring-codes/circumstances/03>, <https://raphaelnussbaumer.com/euring-codes/circumstances/06>, <https://raphaelnussbaumer.com/euring-codes/circumstances/07>, <https://raphaelnussbaumer.com/euring-codes/circumstances/08>, <https://raphaelnussbaumer.com/euring-codes/circumstances/09>, <https://raphaelnussbaumer.com/euring-codes/circumstances/10>, <https://raphaelnussbaumer.com/euring-codes/circumstances/11>, <https://raphaelnussbaumer.com/euring-codes/circumstances/12>, <https://raphaelnussbaumer.com/euring-codes/circumstances/13>, <https://raphaelnussbaumer.com/euring-codes/circumstances/14>, <https://raphaelnussbaumer.com/euring-codes/circumstances/15>, <https://raphaelnussbaumer.com/euring-codes/circumstances/16>, <https://raphaelnussbaumer.com/euring-codes/circumstances/19>, <https://raphaelnussbaumer.com/euring-codes/circumstances/20>, <https://raphaelnussbaumer.com/euring-codes/circumstances/21>, <https://raphaelnussbaumer.com/euring-codes/circumstances/22>, <https://raphaelnussbaumer.com/euring-codes/circumstances/23>, <https://raphaelnussbaumer.com/euring-codes/circumstances/24>, <https://raphaelnussbaumer.com/euring-codes/circumstances/25>, <https://raphaelnussbaumer.com/euring-codes/circumstances/26>, <https://raphaelnussbaumer.com/euring-codes/circumstances/27>, <https://raphaelnussbaumer.com/euring-codes/circumstances/28>, <https://raphaelnussbaumer.com/euring-codes/circumstances/29>, <https://raphaelnussbaumer.com/euring-codes/circumstances/30>, <https://raphaelnussbaumer.com/euring-codes/circumstances/31>, <https://raphaelnussbaumer.com/euring-codes/circumstances/32>, <https://raphaelnussbaumer.com/euring-codes/circumstances/33>, <https://raphaelnussbaumer.com/euring-codes/circumstances/34>, <https://raphaelnussbaumer.com/euring-codes/circumstances/35>, <https://raphaelnussbaumer.com/euring-codes/circumstances/36>, <https://raphaelnussbaumer.com/euring-codes/circumstances/37>, <https://raphaelnussbaumer.com/euring-codes/circumstances/38>, <https://raphaelnussbaumer.com/euring-codes/circumstances/40>, <https://raphaelnussbaumer.com/euring-codes/circumstances/41>, <https://raphaelnussbaumer.com/euring-codes/circumstances/42>, <https://raphaelnussbaumer.com/euring-codes/circumstances/43>, <https://raphaelnussbaumer.com/euring-codes/circumstances/44>, <https://raphaelnussbaumer.com/euring-codes/circumstances/45>, <https://raphaelnussbaumer.com/euring-codes/circumstances/46>, <https://raphaelnussbaumer.com/euring-codes/circumstances/47>, <https://raphaelnussbaumer.com/euring-codes/circumstances/48>, <https://raphaelnussbaumer.com/euring-codes/circumstances/49>, <https://raphaelnussbaumer.com/euring-codes/circumstances/50>, <https://raphaelnussbaumer.com/euring-codes/circumstances/51>, <https://raphaelnussbaumer.com/euring-codes/circumstances/52>, <https://raphaelnussbaumer.com/euring-codes/circumstances/53>, <https://raphaelnussbaumer.com/euring-codes/circumstances/54>, <https://raphaelnussbaumer.com/euring-codes/circumstances/55>, <https://raphaelnussbaumer.com/euring-codes/circumstances/56>, <https://raphaelnussbaumer.com/euring-codes/circumstances/57>, <https://raphaelnussbaumer.com/euring-codes/circumstances/58>, <https://raphaelnussbaumer.com/euring-codes/circumstances/59>, <https://raphaelnussbaumer.com/euring-codes/circumstances/60>, <https://raphaelnussbaumer.com/euring-codes/circumstances/61>, <https://raphaelnussbaumer.com/euring-codes/circumstances/62>, <https://raphaelnussbaumer.com/euring-codes/circumstances/63>, <https://raphaelnussbaumer.com/euring-codes/circumstances/64>, <https://raphaelnussbaumer.com/euring-codes/circumstances/65>, <https://raphaelnussbaumer.com/euring-codes/circumstances/66>, <https://raphaelnussbaumer.com/euring-codes/circumstances/67>, <https://raphaelnussbaumer.com/euring-codes/circumstances/68>, <https://raphaelnussbaumer.com/euring-codes/circumstances/69>, <https://raphaelnussbaumer.com/euring-codes/circumstances/70>, <https://raphaelnussbaumer.com/euring-codes/circumstances/71>, <https://raphaelnussbaumer.com/euring-codes/circumstances/72>, <https://raphaelnussbaumer.com/euring-codes/circumstances/73>, <https://raphaelnussbaumer.com/euring-codes/circumstances/74>, <https://raphaelnussbaumer.com/euring-codes/circumstances/75>, <https://raphaelnussbaumer.com/euring-codes/circumstances/76>, <https://raphaelnussbaumer.com/euring-codes/circumstances/77>, <https://raphaelnussbaumer.com/euring-codes/circumstances/78>, <https://raphaelnussbaumer.com/euring-codes/circumstances/80>, <https://raphaelnussbaumer.com/euring-codes/circumstances/81>, <https://raphaelnussbaumer.com/euring-codes/circumstances/82>, <https://raphaelnussbaumer.com/euring-codes/circumstances/83>, <https://raphaelnussbaumer.com/euring-codes/circumstances/84>, <https://raphaelnussbaumer.com/euring-codes/circumstances/85>, <https://raphaelnussbaumer.com/euring-codes/circumstances/86>, <https://raphaelnussbaumer.com/euring-codes/circumstances/87>, <https://raphaelnussbaumer.com/euring-codes/circumstances/88>, <https://raphaelnussbaumer.com/euring-codes/circumstances/89>, <https://raphaelnussbaumer.com/euring-codes/circumstances/91>, <https://raphaelnussbaumer.com/euring-codes/circumstances/99> .
 
 <https://raphaelnussbaumer.com/euring-codes/circumstances_presumed> a skos:ConceptScheme ;
@@ -2937,7 +2937,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/circumstances_presumed/0>, <https://raphaelnussbaumer.com/euring-codes/circumstances_presumed/1> .
 
 <https://raphaelnussbaumer.com/euring-codes/circumstances_presumed/euring_2020> a skos:Collection ;
-  skos:prefLabel "Circumstances presumed in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Circumstances presumed in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/circumstances_presumed/0>, <https://raphaelnussbaumer.com/euring-codes/circumstances_presumed/1> .
 
 <https://raphaelnussbaumer.com/euring-codes/euring_code_identifier> a skos:ConceptScheme ;
@@ -3011,7 +3011,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/euring_code_identifier/0>, <https://raphaelnussbaumer.com/euring-codes/euring_code_identifier/1>, <https://raphaelnussbaumer.com/euring-codes/euring_code_identifier/2>, <https://raphaelnussbaumer.com/euring-codes/euring_code_identifier/3>, <https://raphaelnussbaumer.com/euring-codes/euring_code_identifier/4> .
 
 <https://raphaelnussbaumer.com/euring-codes/euring_code_identifier/euring_2020> a skos:Collection ;
-  skos:prefLabel "EURING code identifier in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "EURING code identifier in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/euring_code_identifier/0>, <https://raphaelnussbaumer.com/euring-codes/euring_code_identifier/1>, <https://raphaelnussbaumer.com/euring-codes/euring_code_identifier/2>, <https://raphaelnussbaumer.com/euring-codes/euring_code_identifier/3>, <https://raphaelnussbaumer.com/euring-codes/euring_code_identifier/4>, <https://raphaelnussbaumer.com/euring-codes/euring_code_identifier/5>, <https://raphaelnussbaumer.com/euring-codes/euring_code_identifier/6> .
 
 <https://raphaelnussbaumer.com/euring-codes/state_of_wing_point> a skos:ConceptScheme ;
@@ -3078,7 +3078,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/state_of_wing_point/U>, <https://raphaelnussbaumer.com/euring-codes/state_of_wing_point/A>, <https://raphaelnussbaumer.com/euring-codes/state_of_wing_point/B>, <https://raphaelnussbaumer.com/euring-codes/state_of_wing_point/G>, <https://raphaelnussbaumer.com/euring-codes/state_of_wing_point/M>, <https://raphaelnussbaumer.com/euring-codes/state_of_wing_point/V> .
 
 <https://raphaelnussbaumer.com/euring-codes/state_of_wing_point/euring_2020> a skos:Collection ;
-  skos:prefLabel "State of wing point in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "State of wing point in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/state_of_wing_point/U>, <https://raphaelnussbaumer.com/euring-codes/state_of_wing_point/A>, <https://raphaelnussbaumer.com/euring-codes/state_of_wing_point/B>, <https://raphaelnussbaumer.com/euring-codes/state_of_wing_point/G>, <https://raphaelnussbaumer.com/euring-codes/state_of_wing_point/M>, <https://raphaelnussbaumer.com/euring-codes/state_of_wing_point/V> .
 
 <https://raphaelnussbaumer.com/euring-codes/bill_method> a skos:ConceptScheme ;
@@ -3127,7 +3127,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/bill_method/C>, <https://raphaelnussbaumer.com/euring-codes/bill_method/F>, <https://raphaelnussbaumer.com/euring-codes/bill_method/N>, <https://raphaelnussbaumer.com/euring-codes/bill_method/S> .
 
 <https://raphaelnussbaumer.com/euring-codes/bill_method/euring_2020> a skos:Collection ;
-  skos:prefLabel "Bill method in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Bill method in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/bill_method/C>, <https://raphaelnussbaumer.com/euring-codes/bill_method/F>, <https://raphaelnussbaumer.com/euring-codes/bill_method/N>, <https://raphaelnussbaumer.com/euring-codes/bill_method/S> .
 
 <https://raphaelnussbaumer.com/euring-codes/tarsus_method> a skos:ConceptScheme ;
@@ -3167,7 +3167,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/tarsus_method/M>, <https://raphaelnussbaumer.com/euring-codes/tarsus_method/S>, <https://raphaelnussbaumer.com/euring-codes/tarsus_method/T> .
 
 <https://raphaelnussbaumer.com/euring-codes/tarsus_method/euring_2020> a skos:Collection ;
-  skos:prefLabel "Tarsus method in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Tarsus method in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/tarsus_method/M>, <https://raphaelnussbaumer.com/euring-codes/tarsus_method/S>, <https://raphaelnussbaumer.com/euring-codes/tarsus_method/T> .
 
 <https://raphaelnussbaumer.com/euring-codes/fat_score_method> a skos:ConceptScheme ;
@@ -3191,6 +3191,7 @@
   skos:notation "E" ;
   skos:prefLabel "ESF"@en ;
   skos:definition "European Science Foundation scale, 0-8 (Bairlein 1995)."@en ;
+  skos:scopeNote "The ESF manual uses the Kaiser (1993) 0-8 scale; EURING does not say so (Q07)."@en ;
   skos:altLabel "ESF"@en ;
   skos:altLabel "ESF"@en .
 
@@ -3208,7 +3209,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/fat_score_method/B>, <https://raphaelnussbaumer.com/euring-codes/fat_score_method/E>, <https://raphaelnussbaumer.com/euring-codes/fat_score_method/P> .
 
 <https://raphaelnussbaumer.com/euring-codes/fat_score_method/euring_2020> a skos:Collection ;
-  skos:prefLabel "Fat score method in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Fat score method in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/fat_score_method/B>, <https://raphaelnussbaumer.com/euring-codes/fat_score_method/E>, <https://raphaelnussbaumer.com/euring-codes/fat_score_method/P> .
 
 <https://raphaelnussbaumer.com/euring-codes/pectoral_muscle> a skos:ConceptScheme ;
@@ -3257,7 +3258,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/pectoral_muscle/0>, <https://raphaelnussbaumer.com/euring-codes/pectoral_muscle/1>, <https://raphaelnussbaumer.com/euring-codes/pectoral_muscle/2>, <https://raphaelnussbaumer.com/euring-codes/pectoral_muscle/3> .
 
 <https://raphaelnussbaumer.com/euring-codes/pectoral_muscle/euring_2020> a skos:Collection ;
-  skos:prefLabel "Pectoral muscle in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Pectoral muscle in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/pectoral_muscle/0>, <https://raphaelnussbaumer.com/euring-codes/pectoral_muscle/1>, <https://raphaelnussbaumer.com/euring-codes/pectoral_muscle/2>, <https://raphaelnussbaumer.com/euring-codes/pectoral_muscle/3> .
 
 <https://raphaelnussbaumer.com/euring-codes/brood_patch> a skos:ConceptScheme ;
@@ -3333,7 +3334,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/brood_patch/0>, <https://raphaelnussbaumer.com/euring-codes/brood_patch/1>, <https://raphaelnussbaumer.com/euring-codes/brood_patch/2>, <https://raphaelnussbaumer.com/euring-codes/brood_patch/3>, <https://raphaelnussbaumer.com/euring-codes/brood_patch/4>, <https://raphaelnussbaumer.com/euring-codes/brood_patch/5>, <https://raphaelnussbaumer.com/euring-codes/brood_patch/P> .
 
 <https://raphaelnussbaumer.com/euring-codes/brood_patch/euring_2020> a skos:Collection ;
-  skos:prefLabel "Brood patch in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Brood patch in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/brood_patch/0>, <https://raphaelnussbaumer.com/euring-codes/brood_patch/1>, <https://raphaelnussbaumer.com/euring-codes/brood_patch/2>, <https://raphaelnussbaumer.com/euring-codes/brood_patch/3>, <https://raphaelnussbaumer.com/euring-codes/brood_patch/4>, <https://raphaelnussbaumer.com/euring-codes/brood_patch/5>, <https://raphaelnussbaumer.com/euring-codes/brood_patch/P> .
 
 <https://raphaelnussbaumer.com/euring-codes/moult> a skos:ConceptScheme ;
@@ -3400,7 +3401,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/moult/B>, <https://raphaelnussbaumer.com/euring-codes/moult/J>, <https://raphaelnussbaumer.com/euring-codes/moult/M>, <https://raphaelnussbaumer.com/euring-codes/moult/P>, <https://raphaelnussbaumer.com/euring-codes/moult/X>, <https://raphaelnussbaumer.com/euring-codes/moult/U> .
 
 <https://raphaelnussbaumer.com/euring-codes/moult/euring_2020> a skos:Collection ;
-  skos:prefLabel "Moult in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Moult in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/moult/B>, <https://raphaelnussbaumer.com/euring-codes/moult/J>, <https://raphaelnussbaumer.com/euring-codes/moult/M>, <https://raphaelnussbaumer.com/euring-codes/moult/P>, <https://raphaelnussbaumer.com/euring-codes/moult/X>, <https://raphaelnussbaumer.com/euring-codes/moult/U> .
 
 <https://raphaelnussbaumer.com/euring-codes/plumage_code> a skos:ConceptScheme ;
@@ -3557,7 +3558,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/plumage_code/U>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/A>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/B>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/D>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/E>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/F>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/I>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/J>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/W>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/1>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/2>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/3>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/4>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/5>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/6>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/7> .
 
 <https://raphaelnussbaumer.com/euring-codes/plumage_code/euring_2020> a skos:Collection ;
-  skos:prefLabel "Plumage code in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Plumage code in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/plumage_code/U>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/A>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/B>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/D>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/E>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/F>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/I>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/J>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/W>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/1>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/2>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/3>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/4>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/5>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/6>, <https://raphaelnussbaumer.com/euring-codes/plumage_code/7> .
 
 <https://raphaelnussbaumer.com/euring-codes/primary_moult> a skos:ConceptScheme ;
@@ -3643,13 +3644,13 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/primary_moult/0>, <https://raphaelnussbaumer.com/euring-codes/primary_moult/1>, <https://raphaelnussbaumer.com/euring-codes/primary_moult/2>, <https://raphaelnussbaumer.com/euring-codes/primary_moult/3>, <https://raphaelnussbaumer.com/euring-codes/primary_moult/4>, <https://raphaelnussbaumer.com/euring-codes/primary_moult/5>, <https://raphaelnussbaumer.com/euring-codes/primary_moult/V>, <https://raphaelnussbaumer.com/euring-codes/primary_moult/X> .
 
 <https://raphaelnussbaumer.com/euring-codes/primary_moult/euring_2020> a skos:Collection ;
-  skos:prefLabel "Primary moult score in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Primary moult score in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/primary_moult/0>, <https://raphaelnussbaumer.com/euring-codes/primary_moult/1>, <https://raphaelnussbaumer.com/euring-codes/primary_moult/2>, <https://raphaelnussbaumer.com/euring-codes/primary_moult/3>, <https://raphaelnussbaumer.com/euring-codes/primary_moult/4>, <https://raphaelnussbaumer.com/euring-codes/primary_moult/5>, <https://raphaelnussbaumer.com/euring-codes/primary_moult/V>, <https://raphaelnussbaumer.com/euring-codes/primary_moult/X> .
 
 <https://raphaelnussbaumer.com/euring-codes/alula> a skos:ConceptScheme ;
   skos:prefLabel "Alula"@en ;
   skos:definition "Old or new state of the alula feathers."@en ;
-  skos:scopeNote "In 2000+, three characters, smallest feather first (e.g. U10); see the questions."@en ;
+  skos:scopeNote "Three characters, smallest feather first (e.g. U10), in 2000+ and 2020; the three outermost for species with more than three (Q01)."@en ;
   dcterms:isPartOf <https://raphaelnussbaumer.com/euring-codes/> .
 
 <https://raphaelnussbaumer.com/euring-codes/alula/0> a skos:Concept ;
@@ -3684,7 +3685,7 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/alula/0>, <https://raphaelnussbaumer.com/euring-codes/alula/1>, <https://raphaelnussbaumer.com/euring-codes/alula/U> .
 
 <https://raphaelnussbaumer.com/euring-codes/alula/euring_2020> a skos:Collection ;
-  skos:prefLabel "Alula in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Alula in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/alula/0>, <https://raphaelnussbaumer.com/euring-codes/alula/1>, <https://raphaelnussbaumer.com/euring-codes/alula/U> .
 
 <https://raphaelnussbaumer.com/euring-codes/carpal_covert> a skos:ConceptScheme ;
@@ -3715,5 +3716,5 @@
   skos:member <https://raphaelnussbaumer.com/euring-codes/carpal_covert/0>, <https://raphaelnussbaumer.com/euring-codes/carpal_covert/1> .
 
 <https://raphaelnussbaumer.com/euring-codes/carpal_covert/euring_2020> a skos:Collection ;
-  skos:prefLabel "Carpal covert in EURING Exchange Code 2020 and its on-line code tables"@en ;
+  skos:prefLabel "Carpal covert in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
   skos:member <https://raphaelnussbaumer.com/euring-codes/carpal_covert/0>, <https://raphaelnussbaumer.com/euring-codes/carpal_covert/1> .

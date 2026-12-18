@@ -7,4 +7,4 @@ notation,prefLabel,definition,scopeNote,status,proposed_by,euring_2000plus,eurin
 5,ring changed,Ring changed.,,accepted,,ring changed,ring changed
 6,"ring removed, bird released alive","Ring removed, bird released alive.",,accepted,,"ring removed, bird released alive","ring removed, bird released alive"
 7,ring added although one was already present,Ring added although one was already present.,,accepted,,ring added although one was already present,ring added although one was already present
-9,no information,No information.,"In the 2020 tables (per the euring package), not in 2000+ v116.1.",accepted,,,no information
+9,no information,No information.,Added in 2020 v202 (13 Nov 2024); not in v201 or 2000+ (Q05).,accepted,,,no information

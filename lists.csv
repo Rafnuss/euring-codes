@@ -29,5 +29,5 @@ brood_patch,Brood patch,State of the brood patch.,Brood Patch,
 moult,Moult,Kind of moult seen.,Moult,
 plumage_code,Plumage code,Plumage of the bird. Digits 1-7 are for waders only (summer/winter scale).,Plumage Code,
 primary_moult,Primary moult score,"Score of one primary, written one character per feather from inner to outer.",Primary Moult,"Primary score = sum of the digits, with V and X counted as 0. Example: 555554321X (a finch)."
-alula,Alula,Old or new state of the alula feathers.,Alula,"In 2000+, three characters, smallest feather first (e.g. U10); see the questions."
+alula,Alula,Old or new state of the alula feathers.,Alula,"Three characters, smallest feather first (e.g. U10), in 2000+ and 2020; the three outermost for species with more than three (Q01)."
 carpal_covert,Carpal covert,Old or new state of the carpal covert.,Carpal Covert,

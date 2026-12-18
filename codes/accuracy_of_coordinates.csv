@@ -1,5 +1,5 @@
 notation,prefLabel,definition,scopeNote,status,proposed_by,euring_2000plus,euring_2020
-0,given coordinates,Accurate to the given coordinates.,"The 2020 tables add 'radius 1 km', which is also letter G.",accepted,,given coordinates,radius 1 km
+0,given coordinates,Accurate to the given coordinates.,"In 2020, accurate to the given co-ordinates within a 1 km radius, the same as letter G. Letters N-Y are unassigned; for unknown accuracy use 9 or Z (Q03).",accepted,,given coordinates,radius 1 km
 1,radius 5 km,Radius 5 km.,,accepted,,radius 5 km,radius 5 km
 2,radius 10 km,Radius 10 km.,,accepted,,radius 10 km,radius 10 km
 3,radius 20 km,Radius 20 km.,,accepted,,radius 20 km,radius 20 km
