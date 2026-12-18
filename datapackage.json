@@ -1,7 +1,7 @@
 {
   "name": "euring-codes",
   "title": "EURING codes (unofficial draft)",
-  "description": "The code tables of the EURING Exchange Code 2000+ and 2020, as CSV and SKOS, with the differences between versions and open questions. An unofficial demonstration of how the tables could be published; not endorsed by EURING.",
+  "description": "The code tables of the EURING Exchange Code 2000+ and 2020, as CSV and SKOS, with the differences between versions. An unofficial demonstration of how the tables could be published; not endorsed by EURING.",
   "resources": [
     {
       "name": "documents",
@@ -57,7 +57,7 @@
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -72,68 +72,12 @@
             "type": "string"
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           }
         ],
         "primaryKey": [
           "list"
-        ]
-      }
-    },
-    {
-      "name": "questions",
-      "path": "questions.csv",
-      "profile": "tabular-data-resource",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "id",
-            "type": "string",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "list",
-            "type": "string"
-          },
-          {
-            "name": "notation",
-            "type": "string"
-          },
-          {
-            "name": "question",
-            "type": "string",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "evidence",
-            "type": "string"
-          },
-          {
-            "name": "raised_by",
-            "type": "string"
-          },
-          {
-            "name": "status",
-            "type": "string",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "answer",
-            "type": "string"
-          }
-        ],
-        "primaryKey": [
-          "id"
         ]
       }
     },
@@ -147,14 +91,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -168,7 +112,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -197,7 +141,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -211,14 +155,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -232,7 +176,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -261,7 +205,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -275,14 +219,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -296,7 +240,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -325,7 +269,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -339,14 +283,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -360,7 +304,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -389,7 +333,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -403,14 +347,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -424,7 +368,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -453,7 +397,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -467,14 +411,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -488,7 +432,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -517,7 +461,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -531,14 +475,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -552,7 +496,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -581,7 +525,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -595,14 +539,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -616,7 +560,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -645,7 +589,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -659,14 +603,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -680,7 +624,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -709,7 +653,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -723,14 +667,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -744,7 +688,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -773,7 +717,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -787,14 +731,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -808,7 +752,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -837,7 +781,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -851,14 +795,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -872,7 +816,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -901,7 +845,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -915,14 +859,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -936,7 +880,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -965,7 +909,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -979,14 +923,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -1000,7 +944,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -1029,7 +973,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -1043,14 +987,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -1064,7 +1008,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -1093,7 +1037,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -1107,14 +1051,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -1128,7 +1072,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -1157,7 +1101,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -1171,14 +1115,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -1192,7 +1136,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -1221,7 +1165,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -1235,14 +1179,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -1256,7 +1200,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -1285,7 +1229,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -1299,14 +1243,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -1320,7 +1264,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -1349,7 +1293,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -1363,14 +1307,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -1384,7 +1328,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -1413,7 +1357,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -1427,14 +1371,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -1448,7 +1392,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -1477,7 +1421,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -1491,14 +1435,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -1512,7 +1456,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -1541,7 +1485,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -1555,14 +1499,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -1576,7 +1520,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -1605,7 +1549,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -1619,14 +1563,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -1640,7 +1584,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -1669,7 +1613,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -1683,14 +1627,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -1704,7 +1648,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -1733,7 +1677,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -1747,14 +1691,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -1768,7 +1712,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -1797,7 +1741,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -1811,14 +1755,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -1832,7 +1776,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -1861,7 +1805,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -1875,14 +1819,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -1896,7 +1840,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -1925,7 +1869,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -1939,14 +1883,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -1960,7 +1904,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -1989,7 +1933,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -2003,14 +1947,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -2024,7 +1968,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -2053,7 +1997,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -2067,14 +2011,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -2088,7 +2032,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -2117,7 +2061,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     },
@@ -2131,14 +2075,14 @@
       "schema": {
         "fields": [
           {
-            "name": "notation",
+            "name": "code",
             "type": "string",
             "constraints": {
               "required": true
             }
           },
           {
-            "name": "prefLabel",
+            "name": "label",
             "type": "string",
             "constraints": {
               "required": true
@@ -2152,7 +2096,7 @@
             }
           },
           {
-            "name": "scopeNote",
+            "name": "note",
             "type": "string"
           },
           {
@@ -2181,7 +2125,7 @@
           }
         ],
         "primaryKey": [
-          "notation"
+          "code"
         ]
       }
     }

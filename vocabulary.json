@@ -1,7 +1,7 @@
 {
   "name": "euring-codes",
   "title": "EURING codes (unofficial draft)",
-  "description": "The code tables of the EURING Exchange Code 2000+ and 2020, as CSV and SKOS, with the differences between versions and open questions. An unofficial demonstration of how the tables could be published; not endorsed by EURING.",
+  "description": "The code tables of the EURING Exchange Code 2000+ and 2020, as CSV and SKOS, with the differences between versions. An unofficial demonstration of how the tables could be published; not endorsed by EURING.",
   "base_iri": "https://raphaelnussbaumer.com/euring-codes/",
   "status": "unofficial draft, not endorsed by EURING",
   "license": "to be agreed with EURING"

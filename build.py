@@ -6,16 +6,16 @@ described in vocabulary.json. Sources (edit these):
     documents.csv     the scheme documents the codes come from (one column each in codes/)
     lists.csv         one row per code list
     codes/<list>.csv  one row per code
-    questions.csv     open and answered questions
 
 Written by this script (do not edit):
 
     datapackage.json  Frictionless description of the CSV files
     skos/<name>.ttl   the lists as SKOS concept schemes (Turtle)
-    QUESTIONS.md      the questions, grouped by list
 
     python build.py           check and write
     python build.py --check   check, and fail if a written file is out of date
+
+Questions about the codes are GitHub issues, not files.
 """
 import csv
 import json
@@ -24,9 +24,9 @@ from pathlib import Path
 from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent
-CODE_COLUMNS = ["notation", "prefLabel", "definition", "scopeNote", "status", "proposed_by"]
+CODE_COLUMNS = ["code", "label", "definition", "note", "status", "proposed_by"]
+LIST_COLUMNS = ["list", "label", "definition", "field", "note"]
 STATUSES = {"accepted", "proposed", "deprecated"}
-QUESTION_COLUMNS = ["id", "list", "notation", "question", "evidence", "raised_by", "status", "answer"]
 
 
 def read(path):
@@ -40,7 +40,9 @@ def check():
     errors = []
     _, documents = read(ROOT / "documents.csv")
     doc_ids = [d["id"] for d in documents]
-    _, lists = read(ROOT / "lists.csv")
+    columns, lists = read(ROOT / "lists.csv")
+    if columns != LIST_COLUMNS:
+        errors.append(f"lists.csv: columns must be {LIST_COLUMNS}")
     list_names = [l["list"] for l in lists]
     files = sorted(p.stem for p in (ROOT / "codes").glob("*.csv"))
     for name in set(files) ^ set(list_names):
@@ -53,12 +55,12 @@ def check():
             continue
         seen = set()
         for r in rows:
-            where = f"codes/{name}.csv, {r['notation']!r}"
-            if not r["notation"] or r["notation"] in seen:
-                errors.append(f"{where}: notation empty or repeated")
-            seen.add(r["notation"])
-            if not r["prefLabel"] or not r["definition"]:
-                errors.append(f"{where}: prefLabel and definition are required")
+            where = f"codes/{name}.csv, {r['code']!r}"
+            if not r["code"] or r["code"] in seen:
+                errors.append(f"{where}: code empty or repeated")
+            seen.add(r["code"])
+            if not r["label"] or not r["definition"]:
+                errors.append(f"{where}: label and definition are required")
             if r["status"] not in STATUSES:
                 errors.append(f"{where}: status must be one of {sorted(STATUSES)}")
             used = [d for d in doc_ids if r[d]]
@@ -67,26 +69,12 @@ def check():
             if r["status"] == "proposed" and (used or not r["proposed_by"]):
                 errors.append(f"{where}: proposed codes need proposed_by and no document wording")
         codes[name] = rows
-    _, questions = read(ROOT / "questions.csv")
-    seen = set()
-    for q in questions:
-        where = f"questions.csv, {q['id']}"
-        if not q["id"] or q["id"] in seen:
-            errors.append(f"{where}: id empty or repeated")
-        seen.add(q["id"])
-        if q["list"] and q["list"] not in codes:
-            errors.append(f"{where}: unknown list {q['list']!r}")
-        elif q["notation"] and q["notation"] not in {r["notation"] for r in codes.get(q["list"], [])}:
-            errors.append(f"{where}: unknown code {q['notation']!r} in {q['list']!r}")
-        if q["status"] not in ("open", "answered", "closed") or (q["status"] != "open") != bool(q["answer"]):
-            errors.append(f"{where}: status is open (no answer), answered (with the answer) "
-                          "or closed (not pursued, with the reason)")
     if errors:
         sys.exit("\n".join(errors))
-    return meta, documents, lists, codes, questions
+    return meta, documents, lists, codes
 
 
-def datapackage(meta, documents, lists, codes):
+def datapackage(meta, documents, codes):
     def resource(name, path, fields, key):
         return {"name": name, "path": path, "profile": "tabular-data-resource", "format": "csv",
                 "mediatype": "text/csv", "encoding": "utf-8",
@@ -98,19 +86,18 @@ def datapackage(meta, documents, lists, codes):
         return {**f, "constraints": constraints} if constraints else f
 
     doc_ids = [d["id"] for d in documents]
-    code_fields = ([field("notation", True), field("prefLabel", True), field("definition", True), field("scopeNote"),
+    code_fields = ([field("code", True), field("label", True), field("definition", True), field("note"),
                     field("status", True, sorted(STATUSES)), field("proposed_by")] + [field(d) for d in doc_ids])
     resources = [
         resource("documents", "documents.csv", [field("id", True), field("title", True), field("date"), field("url")], ["id"]),
-        resource("lists", "lists.csv", [field(c, c in ("list", "prefLabel")) for c in
-                                        ["list", "prefLabel", "definition", "field", "scopeNote"]], ["list"]),
-        resource("questions", "questions.csv", [field(c, c in ("id", "question", "status")) for c in QUESTION_COLUMNS], ["id"]),
-    ] + [resource(name, f"codes/{name}.csv", code_fields, ["notation"]) for name in codes]
+        resource("lists", "lists.csv", [field(c, c in ("list", "label")) for c in LIST_COLUMNS], ["list"]),
+    ] + [resource(name, f"codes/{name}.csv", code_fields, ["code"]) for name in codes]
     return {"name": meta["name"], "title": meta["title"], "description": meta["description"],
             "resources": resources}
 
 
 def turtle(meta, documents, lists, codes):
+    """CSV column -> SKOS: code = skos:notation, label = skos:prefLabel, note = skos:scopeNote."""
     def lit(text):
         return '"' + text.replace("\\", "\\\\").replace('"', '\\"').replace("\n", "\\n") + '"@en'
 
@@ -121,19 +108,19 @@ def turtle(meta, documents, lists, codes):
     for l in lists:
         name = l["list"]
         scheme = f"<{base}{name}>"
-        out += [f"{scheme} a skos:ConceptScheme ;", f"  skos:prefLabel {lit(l['prefLabel'])} ;"]
+        out += [f"{scheme} a skos:ConceptScheme ;", f"  skos:prefLabel {lit(l['label'])} ;"]
         if l["definition"]:
             out.append(f"  skos:definition {lit(l['definition'])} ;")
-        if l["scopeNote"]:
-            out.append(f"  skos:scopeNote {lit(l['scopeNote'])} ;")
+        if l["note"]:
+            out.append(f"  skos:scopeNote {lit(l['note'])} ;")
         out += [f"  dcterms:isPartOf <{base}> .", ""]
         for r in codes[name]:
-            concept = f"<{base}{name}/{quote(r['notation'], safe='')}>"
+            concept = f"<{base}{name}/{quote(r['code'], safe='')}>"
             out += [f"{concept} a skos:Concept ;", f"  skos:inScheme {scheme} ;", f"  skos:topConceptOf {scheme} ;",
-                    f'  skos:notation "{r["notation"]}" ;', f"  skos:prefLabel {lit(r['prefLabel'])} ;",
+                    f'  skos:notation "{r["code"]}" ;', f"  skos:prefLabel {lit(r['label'])} ;",
                     f"  skos:definition {lit(r['definition'])} ;"]
-            if r["scopeNote"]:
-                out.append(f"  skos:scopeNote {lit(r['scopeNote'])} ;")
+            if r["note"]:
+                out.append(f"  skos:scopeNote {lit(r['note'])} ;")
             if r["status"] == "proposed":
                 out.append(f"  skos:editorialNote {lit('Proposed by ' + r['proposed_by'] + '; not in any scheme document.')} ;")
             if r["status"] == "deprecated":
@@ -144,49 +131,19 @@ def turtle(meta, documents, lists, codes):
             out[-1] = out[-1][:-2] + " ."
             out.append("")
         for d in documents:
-            members = [r["notation"] for r in codes[name] if r[d["id"]]]
+            members = [r["code"] for r in codes[name] if r[d["id"]]]
             if members:
                 out += [f"<{base}{name}/{d['id']}> a skos:Collection ;",
-                        f"  skos:prefLabel {lit(l['prefLabel'] + ' in ' + d['title'])} ;",
+                        f"  skos:prefLabel {lit(l['label'] + ' in ' + d['title'])} ;",
                         "  skos:member " + ", ".join(f"<{base}{name}/{quote(m, safe='')}>" for m in members) + " .", ""]
     return "\n".join(out)
 
 
-def questions_md(meta, lists, questions):
-    labels = {l["list"]: l["prefLabel"] for l in lists}
-    out = [f"# Questions on the {meta['title']}", "",
-           "Written by `build.py` from `questions.csv`: edit that file. When a question is answered,",
-           "change the code lists, set `status` to `answered`, write the `answer`, and add the decision to",
-           "CHANGELOG.md. A question that will not be pursued is `closed`, with the reason in `answer`.", ""]
-    for status, title in (("open", "Open"), ("answered", "Answered"), ("closed", "Closed without a decision")):
-        group = [q for q in questions if q["status"] == status]
-        if not group:
-            continue
-        out += [f"## {title}", ""]
-        for name in [l["list"] for l in lists] + [""]:
-            items = [q for q in group if q["list"] == name]
-            if not items:
-                continue
-            out += [f"### {labels.get(name, 'General')}", ""]
-            for q in items:
-                code = f" (code `{q['notation']}`)" if q["notation"] else ""
-                out.append(f"- **{q['id']}**{code}: {q['question']}")
-                if q["evidence"]:
-                    out.append(f"  {q['evidence']}")
-                if q["raised_by"]:
-                    out.append(f"  *Raised by {q['raised_by']}.*")
-                if q["answer"]:
-                    out.append(f"  **{'Answer' if status == 'answered' else 'Why closed'}:** {q['answer']}")
-            out.append("")
-    return "\n".join(out)
-
-
 def main():
-    meta, documents, lists, codes, questions = check()
+    meta, documents, lists, codes = check()
     written = {
-        ROOT / "datapackage.json": json.dumps(datapackage(meta, documents, lists, codes), indent=2, ensure_ascii=False) + "\n",
+        ROOT / "datapackage.json": json.dumps(datapackage(meta, documents, codes), indent=2, ensure_ascii=False) + "\n",
         ROOT / "skos" / f"{meta['name']}.ttl": turtle(meta, documents, lists, codes),
-        ROOT / "QUESTIONS.md": questions_md(meta, lists, questions),
     }
     stale = []
     for path, text in written.items():
@@ -197,8 +154,8 @@ def main():
                 path.write_text(text, encoding="utf-8")
     if "--check" in sys.argv and stale:
         sys.exit(f"out of date, run python build.py: {', '.join(map(str, stale))}")
-    print(f"{sum(len(r) for r in codes.values())} codes in {len(codes)} lists, "
-          f"{sum(q['status'] == 'open' for q in questions)} open questions" + (f"; wrote {', '.join(map(str, stale))}" if stale and "--check" not in sys.argv else ""))
+    print(f"{sum(len(r) for r in codes.values())} codes in {len(codes)} lists"
+          + (f"; wrote {', '.join(map(str, stale))}" if stale and "--check" not in sys.argv else ""))
 
 
 if __name__ == "__main__":

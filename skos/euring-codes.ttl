@@ -207,7 +207,7 @@
   skos:notation "9" ;
   skos:prefLabel "no information"@en ;
   skos:definition "No information."@en ;
-  skos:scopeNote "Added in 2020 v202 (13 Nov 2024); not in v201 or 2000+ (Q05)."@en ;
+  skos:scopeNote "Added in 2020 v202 (13 Nov 2024); not in v201 or 2000+ (issue 5)."@en ;
   skos:altLabel "no information"@en .
 
 <https://raphaelnussbaumer.com/euring-codes/metal_ring_information/euring_2000plus> a skos:Collection ;
@@ -1627,7 +1627,7 @@
   skos:notation "9" ;
   skos:prefLabel "proxy date or accuracy unknown"@en ;
   skos:definition "The date is a proxy (2000+) or its accuracy is unknown (2020 tables)."@en ;
-  skos:scopeNote "2000+ and 2020 v201: the date is a proxy. 2020 v202 redefines 9 as accuracy unknown (Q04)."@en ;
+  skos:scopeNote "2000+ and 2020 v201: the date is a proxy. 2020 v202 redefines 9 as accuracy unknown (issue 4)."@en ;
   skos:altLabel "date is a proxy (ring issue date, report date, bird long dead)"@en ;
   skos:altLabel "accuracy unknown"@en .
 
@@ -1651,7 +1651,7 @@
   skos:notation "0" ;
   skos:prefLabel "given coordinates"@en ;
   skos:definition "Accurate to the given coordinates."@en ;
-  skos:scopeNote "In 2020, accurate to the given co-ordinates within a 1 km radius, the same as letter G. Letters N-Y are unassigned; for unknown accuracy use 9 or Z (Q03)."@en ;
+  skos:scopeNote "In 2020, accurate to the given co-ordinates within a 1 km radius, the same as letter G. Letters N-Y are unassigned; for unknown accuracy use 9 or Z (issue 3)."@en ;
   skos:altLabel "given coordinates"@en ;
   skos:altLabel "radius 1 km"@en .
 
@@ -3030,7 +3030,7 @@
   skos:notation "E" ;
   skos:prefLabel "ESF"@en ;
   skos:definition "European Science Foundation scale, 0-8 (Bairlein 1995)."@en ;
-  skos:scopeNote "The ESF manual uses the Kaiser (1993) 0-8 scale; EURING does not say so (Q07)."@en ;
+  skos:scopeNote "The ESF manual uses the Kaiser (1993) 0-8 scale; EURING does not say so (issue 7)."@en ;
   skos:altLabel "ESF"@en ;
   skos:altLabel "ESF"@en .
 
@@ -3489,7 +3489,7 @@
 <https://raphaelnussbaumer.com/euring-codes/alula> a skos:ConceptScheme ;
   skos:prefLabel "Alula"@en ;
   skos:definition "Old or new state of the alula feathers."@en ;
-  skos:scopeNote "Three characters, smallest feather first (e.g. U10), in 2000+ and 2020; the three outermost for species with more than three (Q01)."@en ;
+  skos:scopeNote "Three characters, smallest feather first (e.g. U10), in 2000+ and 2020; the three outermost for species with more than three (issue 1)."@en ;
   dcterms:isPartOf <https://raphaelnussbaumer.com/euring-codes/> .
 
 <https://raphaelnussbaumer.com/euring-codes/alula/0> a skos:Concept ;
