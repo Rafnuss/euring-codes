@@ -81,10 +81,28 @@ the answer when the manuals give one.
 
 ## For software
 
-The files, `build.py` and the GitHub check work as in
-[afring-codes](https://github.com/Rafnuss/afring-codes#for-software-and-data-managers).
+The tables are plain CSV files. `build.py` also writes two files from them:
+
+- `datapackage.json` describes the CSV files as a [Frictionless](https://frictionlessdata.io)
+  data package, so tools can read and validate them.
+- `skos/euring-codes.ttl` has the same tables as [SKOS](https://www.w3.org/TR/skos-reference/),
+  the W3C standard for publishing code lists and vocabularies as linked data, so each code
+  has a stable web address (IRI) other datasets can point to. Each table is a
+  `skos:ConceptScheme` and each row a `skos:Concept`: `code` becomes `skos:notation`, `label`
+  `skos:prefLabel`, `definition` `skos:definition`, `note` `skos:scopeNote`, and the label in
+  each manual a `skos:altLabel`. The codes found in one version form a `skos:Collection`.
+
+What you edit: the files in `codes/`, `lists.csv` (one row per table: label, definition, the
+EURING field it belongs to) `datapackage.json` (name, title, description and `id`, the base IRI of the SKOS file; the build
+rewrites only its resources) and this README (the table of documents is read by the build). After editing, run `python build.py`. It checks the CSV files (required
+columns, no repeated code, valid `status`), rewrites `datapackage.json`, the SKOS file and the
+table of code tables above, and stops with a message if something is wrong. The GitHub check
+runs `python build.py --check`, which fails if a written file is out of date, then validates
+the data package and the SKOS file.
+
 The `euring` Python package (<https://github.com/observation/euring>, BSD-3) was used to check
-the 2020 tables.
+the 2020 tables. The same layout is used in
+[afring-codes](https://github.com/Rafnuss/afring-codes).
 
 ## Licence
 

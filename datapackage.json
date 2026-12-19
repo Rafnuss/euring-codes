@@ -1,45 +1,9 @@
 {
   "name": "euring-codes",
+  "id": "https://raphaelnussbaumer.com/euring-codes/",
   "title": "EURING codes (unofficial draft)",
-  "description": "The code tables of the EURING Exchange Code 2000+ and 2020, as CSV and SKOS, with the differences between versions. An unofficial demonstration of how the tables could be published; not endorsed by EURING.",
+  "description": "The code tables of the EURING Exchange Code, the format European ringing schemes use to exchange their records, versions 2000+ and 2020, as simple tables.",
   "resources": [
-    {
-      "name": "documents",
-      "path": "documents.csv",
-      "profile": "tabular-data-resource",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "id",
-            "type": "string",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "title",
-            "type": "string",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "date",
-            "type": "string"
-          },
-          {
-            "name": "url",
-            "type": "string"
-          }
-        ],
-        "primaryKey": [
-          "id"
-        ]
-      }
-    },
     {
       "name": "lists",
       "path": "lists.csv",

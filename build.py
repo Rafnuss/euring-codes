@@ -1,16 +1,19 @@
 """Check the code lists and write the files made from them.
 
-The same script is used in afring-codes and euring-codes; the repository is
-described in vocabulary.json. Sources (edit these):
+The same script is used in afring-codes and euring-codes. Sources (edit these):
 
-    documents.csv     the scheme documents the codes come from (one column each in codes/)
+    codes/<list>.csv  one row per code; the columns after proposed_by are the scheme
+                      documents, whose titles and links are the table "The scheme
+                      documents" in README.md
     lists.csv         one row per code list
-    codes/<list>.csv  one row per code
+    datapackage.json  name, title, description and id (the base IRI of the SKOS files);
+                      the resources are rewritten by this script
 
 Written by this script (do not edit):
 
-    datapackage.json  Frictionless description of the CSV files
+    datapackage.json  the resources: Frictionless description of the CSV files
     skos/<name>.ttl   the lists as SKOS concept schemes (Turtle)
+    README.md         only the rows of the table of code lists
 
     python build.py           check and write
     python build.py --check   check, and fail if a written file is out of date
@@ -19,6 +22,7 @@ Questions about the codes are GitHub issues, not files.
 """
 import csv
 import json
+import re
 import sys
 from pathlib import Path
 from urllib.parse import quote
@@ -35,11 +39,20 @@ def read(path):
         return reader.fieldnames, list(reader)
 
 
+def readme_documents():
+    """The scheme documents: the table of `id` | [title](url) rows in README.md."""
+    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    return [{"id": m[0], "title": m[1], "url": m[2]}
+            for m in re.findall(r"^\| `(\w+)` \| \[(.+)\]\((\S+)\) \|$", text, re.M)]
+
+
 def check():
-    meta = json.loads((ROOT / "vocabulary.json").read_text())
+    meta = json.loads((ROOT / "datapackage.json").read_text(encoding="utf-8"))
+    documents = readme_documents()
     errors = []
-    _, documents = read(ROOT / "documents.csv")
     doc_ids = [d["id"] for d in documents]
+    if not doc_ids:
+        errors.append("README.md: no table of scheme documents found")
     columns, lists = read(ROOT / "lists.csv")
     if columns != LIST_COLUMNS:
         errors.append(f"lists.csv: columns must be {LIST_COLUMNS}")
@@ -89,11 +102,10 @@ def datapackage(meta, documents, codes):
     code_fields = ([field("code", True), field("label", True), field("definition", True), field("note"),
                     field("status", True, sorted(STATUSES)), field("proposed_by")] + [field(d) for d in doc_ids])
     resources = [
-        resource("documents", "documents.csv", [field("id", True), field("title", True), field("date"), field("url")], ["id"]),
         resource("lists", "lists.csv", [field(c, c in ("list", "label")) for c in LIST_COLUMNS], ["list"]),
     ] + [resource(name, f"codes/{name}.csv", code_fields, ["code"]) for name in codes]
-    return {"name": meta["name"], "title": meta["title"], "description": meta["description"],
-            "resources": resources}
+    return {"name": meta["name"], "id": meta["id"], "title": meta["title"],
+            "description": meta["description"], "resources": resources}
 
 
 def turtle(meta, documents, lists, codes):
@@ -101,7 +113,7 @@ def turtle(meta, documents, lists, codes):
     def lit(text):
         return '"' + text.replace("\\", "\\\\").replace('"', '\\"').replace("\n", "\\n") + '"@en'
 
-    base = meta["base_iri"]
+    base = meta["id"]
     out = ["@prefix skos: <http://www.w3.org/2004/02/skos/core#> .",
            "@prefix dcterms: <http://purl.org/dc/terms/> .",
            "@prefix owl: <http://www.w3.org/2002/07/owl#> .", ""]
@@ -139,11 +151,22 @@ def turtle(meta, documents, lists, codes):
     return "\n".join(out)
 
 
+def readme_with_lists(lists):
+    """README.md with the rows of the table of code lists rewritten from lists.csv."""
+    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    rows = "\n".join(f"| [{l['label']}](codes/{l['list']}.csv) | {l['field']} |" for l in lists) + "\n"
+    new, n = re.subn(r"(^\| List \|[^\n]*\|\n\|---\|---\|\n)(?:\|[^\n]*\n)+", lambda m: m[1] + rows, text, flags=re.M)
+    if n != 1:
+        sys.exit("README.md: need one table starting with '| List |'")
+    return new
+
+
 def main():
     meta, documents, lists, codes = check()
     written = {
         ROOT / "datapackage.json": json.dumps(datapackage(meta, documents, codes), indent=2, ensure_ascii=False) + "\n",
         ROOT / "skos" / f"{meta['name']}.ttl": turtle(meta, documents, lists, codes),
+        ROOT / "README.md": readme_with_lists(lists),
     }
     stale = []
     for path, text in written.items():
