@@ -2,6 +2,1548 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme> a skos:ConceptScheme ;
+  skos:prefLabel "Ringing scheme"@en ;
+  skos:definition "Scheme that issued the ring."@en ;
+  skos:scopeNote "One on-line table serves all versions of the code. It also names schemes outside Europe and schemes that no longer exist, so that their rings can be reported."@en ;
+  dcterms:isPartOf <https://raphaelnussbaumer.com/euring-codes/> .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/AAC> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "AAC" ;
+  skos:prefLabel "Australia, Canberra"@en ;
+  skos:definition "Rings issued by the scheme of Australia, Canberra."@en ;
+  skos:altLabel "Australia, Canberra"@en ;
+  skos:altLabel "Australia, Canberra"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ABT> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ABT" ;
+  skos:prefLabel "Albania, Tirana"@en ;
+  skos:definition "Rings issued by the scheme of Albania, Tirana."@en ;
+  skos:altLabel "Albania, Tirana"@en ;
+  skos:altLabel "Albania, Tirana"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/AJW> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "AJW" ;
+  skos:prefLabel "New Zealand, Wellington"@en ;
+  skos:definition "Rings issued by the scheme of New Zealand, Wellington."@en ;
+  skos:altLabel "New Zealand, Wellington"@en ;
+  skos:altLabel "New Zealand, Wellington"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ALL> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ALL" ;
+  skos:prefLabel "Angola, Luanda"@en ;
+  skos:definition "Rings issued by the scheme of Angola, Luanda."@en ;
+  skos:altLabel "Angola, Luanda"@en ;
+  skos:altLabel "Angola, Luanda"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ARR> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ARR" ;
+  skos:prefLabel "Saudi Arabia, Riyadh"@en ;
+  skos:definition "Rings issued by the scheme of Saudi Arabia, Riyadh."@en ;
+  skos:altLabel "Saudi Arabia, Riyadh"@en ;
+  skos:altLabel "Saudi Arabia, Riyadh"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/AUS> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "AUS" ;
+  skos:prefLabel "Austria, Salzburg"@en ;
+  skos:definition "Rings issued by the scheme of Austria, Salzburg."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Austria, Salzburg"@en ;
+  skos:altLabel "Austria, Salzburg"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/AUW> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "AUW" ;
+  skos:prefLabel "Austria, Vienna"@en ;
+  skos:definition "Rings issued by the scheme of Austria, Vienna."@en ;
+  skos:altLabel "Austria, Vienna"@en ;
+  skos:altLabel "Austria, Vienna"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BAB> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "BAB" ;
+  skos:prefLabel "Brazil, Brasilia"@en ;
+  skos:definition "Rings issued by the scheme of Brazil, Brasilia."@en ;
+  skos:altLabel "Brazil, Brasilia"@en ;
+  skos:altLabel "Brazil, Brasilia"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BGS> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "BGS" ;
+  skos:prefLabel "Bulgaria, Sofia"@en ;
+  skos:definition "Rings issued by the scheme of Bulgaria, Sofia."@en ;
+  skos:altLabel "Bulgaria, Sofia"@en ;
+  skos:altLabel "Bulgaria, Sofia"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BHS> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "BHS" ;
+  skos:prefLabel "Bosnia and Herzegovina, Sarajevo"@en ;
+  skos:definition "Rings issued by the scheme of Bosnia and Herzegovina, Sarajevo."@en ;
+  skos:scopeNote "New scheme 2020."@en ;
+  skos:altLabel "Bosnia and Herzegovina, Sarajevo"@en ;
+  skos:altLabel "Bosnia and Herzegovina, Sarajevo"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BLB> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "BLB" ;
+  skos:prefLabel "Belgium, Brussels"@en ;
+  skos:definition "Rings issued by the scheme of Belgium, Brussels."@en ;
+  skos:altLabel "Belgium, Brussels"@en ;
+  skos:altLabel "Belgium, Brussels"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BLC> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "BLC" ;
+  skos:prefLabel "Belgium, Cogels (Ossendrecht)"@en ;
+  skos:definition "Rings issued by the scheme of Belgium, Cogels (Ossendrecht)."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Belgium, Cogels (Ossendrecht)"@en ;
+  skos:altLabel "Belgium, Cogels (Ossendrecht)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BLN> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "BLN" ;
+  skos:prefLabel "Belgium, NFBVV"@en ;
+  skos:definition "Rings issued by the scheme of Belgium, NFBVV."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Belgium, NFBVV"@en ;
+  skos:altLabel "Belgium, NFBVV"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BYM> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "BYM" ;
+  skos:prefLabel "Belarus, Minsk"@en ;
+  skos:definition "Rings issued by the scheme of Belarus, Minsk."@en ;
+  skos:altLabel "Belarus, Minsk"@en ;
+  skos:altLabel "Belarus, Minsk"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CGH> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "CGH" ;
+  skos:prefLabel "Hong Kong"@en ;
+  skos:definition "Rings issued by the scheme of Hong Kong."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Hong Kong"@en ;
+  skos:altLabel "Hong Kong"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CIJ> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "CIJ" ;
+  skos:prefLabel "Channel Islands, Jersey"@en ;
+  skos:definition "Rings issued by the scheme of Channel Islands, Jersey."@en ;
+  skos:altLabel "Channel Islands, Jersey"@en ;
+  skos:altLabel "Channel Islands, Jersey"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CPB> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "CPB" ;
+  skos:prefLabel "China, Beijing"@en ;
+  skos:definition "Rings issued by the scheme of China, Beijing."@en ;
+  skos:altLabel "China, Beijing"@en ;
+  skos:altLabel "China, Beijing"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CSB> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "CSB" ;
+  skos:prefLabel "Czech Republic, Brno Academy of Sciences"@en ;
+  skos:definition "Rings issued by the scheme of Czech Republic, Brno Academy of Sciences."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Czech Republic, Brno Academy of Sciences"@en ;
+  skos:altLabel "Czech Republic, Brno Academy of Sciences"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CSL> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "CSL" ;
+  skos:prefLabel "Czech Republic, Prague Lotos"@en ;
+  skos:definition "Rings issued by the scheme of Czech Republic, Prague Lotos."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Czech Republic, Prague Lotos"@en ;
+  skos:altLabel "Czech Republic, Prague Lotos"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CSP> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "CSP" ;
+  skos:prefLabel "Czech Republic, Prague (CSP)"@en ;
+  skos:definition "Rings issued by the scheme of Czech Republic, Prague (CSP)."@en ;
+  skos:scopeNote "No longer active. Now CZP or SKB."@en ;
+  skos:altLabel "Czech Republic, Prague (CSP)"@en ;
+  skos:altLabel "Czech Republic, Prague (CSP)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CXT> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "CXT" ;
+  skos:prefLabel "Taiwan, Taipei"@en ;
+  skos:definition "Rings issued by the scheme of Taiwan, Taipei."@en ;
+  skos:altLabel "Taiwan, Taipei"@en ;
+  skos:altLabel "Taiwan, Taipei"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CYC> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "CYC" ;
+  skos:prefLabel "Cyprus, Nicosia"@en ;
+  skos:definition "Rings issued by the scheme of Cyprus, Nicosia."@en ;
+  skos:altLabel "Cyprus, Nicosia"@en ;
+  skos:altLabel "Cyprus, Nicosia"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CYK> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "CYK" ;
+  skos:prefLabel "Cyprus (north), Kuskor"@en ;
+  skos:definition "Rings issued by the scheme of Cyprus (north), Kuskor."@en ;
+  skos:altLabel "Cyprus (north), Kuskor"@en ;
+  skos:altLabel "Cyprus (north), Kuskor"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CZB> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "CZB" ;
+  skos:prefLabel "Czech Republic, Prague Zoo Bohemia"@en ;
+  skos:definition "Rings issued by the scheme of Czech Republic, Prague Zoo Bohemia."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Czech Republic, Prague Zoo Bohemia"@en ;
+  skos:altLabel "Czech Republic, Prague Zoo Bohemia"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CZP> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "CZP" ;
+  skos:prefLabel "Czech Republic, Prague"@en ;
+  skos:definition "Rings issued by the scheme of Czech Republic, Prague."@en ;
+  skos:altLabel "Czech Republic, Prague"@en ;
+  skos:altLabel "Czech Republic, Prague"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DDH> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "DDH" ;
+  skos:prefLabel "Germany, Hiddensee (DDH)"@en ;
+  skos:definition "Rings issued by the scheme of Germany, Hiddensee (DDH)."@en ;
+  skos:scopeNote "No longer active. Now DEH."@en ;
+  skos:altLabel "Germany, Hiddensee (DDH)"@en ;
+  skos:altLabel "Germany, Hiddensee (DDH)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DEH> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "DEH" ;
+  skos:prefLabel "Germany, Hiddensee"@en ;
+  skos:definition "Rings issued by the scheme of Germany, Hiddensee."@en ;
+  skos:altLabel "Germany, Hiddensee"@en ;
+  skos:altLabel "Germany, Hiddensee"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DEN> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "DEN" ;
+  skos:prefLabel "Germany, Nuremberg Zoo"@en ;
+  skos:definition "Rings issued by the scheme of Germany, Nuremberg Zoo."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Germany, Nuremberg Zoo"@en ;
+  skos:altLabel "Germany, Nuremberg Zoo"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DER> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "DER" ;
+  skos:prefLabel "Germany, Radolfzell"@en ;
+  skos:definition "Rings issued by the scheme of Germany, Radolfzell."@en ;
+  skos:altLabel "Germany, Radolfzell"@en ;
+  skos:altLabel "Germany, Radolfzell"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DEW> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "DEW" ;
+  skos:prefLabel "Germany, Wilhelmshaven (Helgoland)"@en ;
+  skos:definition "Rings issued by the scheme of Germany, Wilhelmshaven (Helgoland)."@en ;
+  skos:altLabel "Germany, Wilhelmshaven (Helgoland)"@en ;
+  skos:altLabel "Germany, Wilhelmshaven (Helgoland)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DEZ> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "DEZ" ;
+  skos:prefLabel "Germany, Helgoland Zoological Station"@en ;
+  skos:definition "Rings issued by the scheme of Germany, Helgoland Zoological Station."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Germany, Helgoland Zoological Station"@en ;
+  skos:altLabel "Germany, Helgoland Zoological Station"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DFH> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "DFH" ;
+  skos:prefLabel "Germany, Wilhelmshaven, formerly Helgoland (DFH)"@en ;
+  skos:definition "Rings issued by the scheme of Germany, Wilhelmshaven, formerly Helgoland (DFH)."@en ;
+  skos:scopeNote "No longer active. Now DEW."@en ;
+  skos:altLabel "Germany, Wilhelmshaven, formerly Helgoland (DFH)"@en ;
+  skos:altLabel "Germany, Wilhelmshaven, formerly Helgoland (DFH)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DFR> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "DFR" ;
+  skos:prefLabel "Germany, Radolfzell and Rossitten"@en ;
+  skos:definition "Rings issued by the scheme of Germany, Radolfzell and Rossitten."@en ;
+  skos:scopeNote "No longer active. Now DER."@en ;
+  skos:altLabel "Germany, Radolfzell and Rossitten"@en ;
+  skos:altLabel "Germany, Radolfzell and Rossitten"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DFS> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "DFS" ;
+  skos:prefLabel "Germany, Radolfzell, Süddeutsche Vogelwarte"@en ;
+  skos:definition "Rings issued by the scheme of Germany, Radolfzell, Süddeutsche Vogelwarte."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Germany, Radolfzell, Süddeutsche Vogelwarte"@en ;
+  skos:altLabel "Germany, Radolfzell, Süddeutsche Vogelwarte"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKC> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "DKC" ;
+  skos:prefLabel "Denmark, Copenhagen"@en ;
+  skos:definition "Rings issued by the scheme of Denmark, Copenhagen."@en ;
+  skos:altLabel "Denmark, Copenhagen"@en ;
+  skos:altLabel "Denmark, Copenhagen"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKF> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "DKF" ;
+  skos:prefLabel "Denmark, Frederikssund"@en ;
+  skos:definition "Rings issued by the scheme of Denmark, Frederikssund."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Denmark, Frederikssund"@en ;
+  skos:altLabel "Denmark, Frederikssund"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKH> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "DKH" ;
+  skos:prefLabel "Denmark, Hellerup"@en ;
+  skos:definition "Rings issued by the scheme of Denmark, Hellerup."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Denmark, Hellerup"@en ;
+  skos:altLabel "Denmark, Hellerup"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKK> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "DKK" ;
+  skos:prefLabel "Denmark, Kalø"@en ;
+  skos:definition "Rings issued by the scheme of Denmark, Kalø."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Denmark, Kalø"@en ;
+  skos:altLabel "Denmark, Kalø"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKM> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "DKM" ;
+  skos:prefLabel "Denmark, Viborg Mortensen"@en ;
+  skos:definition "Rings issued by the scheme of Denmark, Viborg Mortensen."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Denmark, Viborg Mortensen"@en ;
+  skos:altLabel "Denmark, Viborg Mortensen"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKO> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "DKO" ;
+  skos:prefLabel "Denmark, Odense"@en ;
+  skos:definition "Rings issued by the scheme of Denmark, Odense."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Denmark, Odense"@en ;
+  skos:altLabel "Denmark, Odense"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKV> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "DKV" ;
+  skos:prefLabel "Denmark, Viborg Skovgaard"@en ;
+  skos:definition "Rings issued by the scheme of Denmark, Viborg Skovgaard."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Denmark, Viborg Skovgaard"@en ;
+  skos:altLabel "Denmark, Viborg Skovgaard"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/EGC> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "EGC" ;
+  skos:prefLabel "Egypt, Cairo"@en ;
+  skos:definition "Rings issued by the scheme of Egypt, Cairo."@en ;
+  skos:altLabel "Egypt, Cairo"@en ;
+  skos:altLabel "Egypt, Cairo"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESA> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ESA" ;
+  skos:prefLabel "Spain, Aranzadi"@en ;
+  skos:definition "Rings issued by the scheme of Spain, Aranzadi."@en ;
+  skos:altLabel "Spain, Aranzadi"@en ;
+  skos:altLabel "Spain, Aranzadi"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESC> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ESC" ;
+  skos:prefLabel "Spain, Catalan Ornithological Institute (ICO)"@en ;
+  skos:definition "Rings issued by the scheme of Spain, Catalan Ornithological Institute (ICO)."@en ;
+  skos:altLabel "Spain, Catalan Ornithological Institute (ICO)"@en ;
+  skos:altLabel "Spain, Catalan Ornithological Institute (ICO)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESE> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ESE" ;
+  skos:prefLabel "Spain, Seville (Biological Station Doñana)"@en ;
+  skos:definition "Rings issued by the scheme of Spain, Seville (Biological Station Doñana)."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Spain, Seville (Biological Station Doñana)"@en ;
+  skos:altLabel "Spain, Seville (Biological Station Doñana)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESF> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ESF" ;
+  skos:prefLabel "Spain, Forest Institute"@en ;
+  skos:definition "Rings issued by the scheme of Spain, Forest Institute."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Spain, Forest Institute"@en ;
+  skos:altLabel "Spain, Forest Institute"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESI> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ESI" ;
+  skos:prefLabel "Spain, Madrid (ICONA)"@en ;
+  skos:definition "Rings issued by the scheme of Spain, Madrid (ICONA)."@en ;
+  skos:altLabel "Spain, Madrid (ICONA)"@en ;
+  skos:altLabel "Spain, Madrid (ICONA)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESM> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ESM" ;
+  skos:prefLabel "Spain, Madrid (SEO)"@en ;
+  skos:definition "Rings issued by the scheme of Spain, Madrid (SEO)."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Spain, Madrid (SEO)"@en ;
+  skos:altLabel "Spain, Madrid (SEO)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESS> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ESS" ;
+  skos:prefLabel "Spain, SEO/BirdLife"@en ;
+  skos:definition "Rings issued by the scheme of Spain, SEO/BirdLife."@en ;
+  skos:altLabel "Spain, SEO/BirdLife"@en ;
+  skos:altLabel "Spain, SEO/BirdLife"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ETK> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ETK" ;
+  skos:prefLabel "Estonia, Kielkond"@en ;
+  skos:definition "Rings issued by the scheme of Estonia, Kielkond."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Estonia, Kielkond"@en ;
+  skos:altLabel "Estonia, Kielkond"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ETM> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ETM" ;
+  skos:prefLabel "Estonia, Matsalu"@en ;
+  skos:definition "Rings issued by the scheme of Estonia, Matsalu."@en ;
+  skos:altLabel "Estonia, Matsalu"@en ;
+  skos:altLabel "Estonia, Matsalu"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ETT> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ETT" ;
+  skos:prefLabel "Estonia, Tartu University"@en ;
+  skos:definition "Rings issued by the scheme of Estonia, Tartu University."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Estonia, Tartu University"@en ;
+  skos:altLabel "Estonia, Tartu University"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/FPP> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "FPP" ;
+  skos:prefLabel "South Africa, Pretoria and Cape Town"@en ;
+  skos:definition "Rings issued by the scheme of South Africa, Pretoria and Cape Town."@en ;
+  skos:altLabel "South Africa, Pretoria and Cape Town"@en ;
+  skos:altLabel "South Africa, Pretoria and Cape Town"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/FRP> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "FRP" ;
+  skos:prefLabel "France, Paris"@en ;
+  skos:definition "Rings issued by the scheme of France, Paris."@en ;
+  skos:altLabel "France, Paris"@en ;
+  skos:altLabel "France, Paris"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/FRS> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "FRS" ;
+  skos:prefLabel "France, Strasbourg"@en ;
+  skos:definition "Rings issued by the scheme of France, Strasbourg."@en ;
+  skos:altLabel "France, Strasbourg"@en ;
+  skos:altLabel "France, Strasbourg"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/FRV> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "FRV" ;
+  skos:prefLabel "France, Versailles"@en ;
+  skos:definition "Rings issued by the scheme of France, Versailles."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "France, Versailles"@en ;
+  skos:altLabel "France, Versailles"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/FVK> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "FVK" ;
+  skos:prefLabel "Malaysia, Kuala Lumpur"@en ;
+  skos:definition "Rings issued by the scheme of Malaysia, Kuala Lumpur."@en ;
+  skos:altLabel "Malaysia, Kuala Lumpur"@en ;
+  skos:altLabel "Malaysia, Kuala Lumpur"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBB> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "GBB" ;
+  skos:prefLabel "United Kingdom, Aberdeen (Landsborough Thomson)"@en ;
+  skos:definition "Rings issued by the scheme of United Kingdom, Aberdeen (Landsborough Thomson)."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "United Kingdom, Aberdeen (Landsborough Thomson)"@en ;
+  skos:altLabel "United Kingdom, Aberdeen (Landsborough Thomson)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBD> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "GBD" ;
+  skos:prefLabel "United Kingdom, Fordingbridge"@en ;
+  skos:definition "Rings issued by the scheme of United Kingdom, Fordingbridge."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "United Kingdom, Fordingbridge"@en ;
+  skos:altLabel "United Kingdom, Fordingbridge"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBG> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "GBG" ;
+  skos:prefLabel "United Kingdom, Aberdeen (grouse study)"@en ;
+  skos:definition "Rings issued by the scheme of United Kingdom, Aberdeen (grouse study)."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "United Kingdom, Aberdeen (grouse study)"@en ;
+  skos:altLabel "United Kingdom, Aberdeen (grouse study)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBO> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "GBO" ;
+  skos:prefLabel "United Kingdom, National Institute of Oceanography"@en ;
+  skos:definition "Rings issued by the scheme of United Kingdom, National Institute of Oceanography."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "United Kingdom, National Institute of Oceanography"@en ;
+  skos:altLabel "United Kingdom, National Institute of Oceanography"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBR> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "GBR" ;
+  skos:prefLabel "United Kingdom, Orielton"@en ;
+  skos:definition "Rings issued by the scheme of United Kingdom, Orielton."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "United Kingdom, Orielton"@en ;
+  skos:altLabel "United Kingdom, Orielton"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBT> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "GBT" ;
+  skos:prefLabel "United Kingdom and Ireland, British Museum (Tring, Thetford)"@en ;
+  skos:definition "Rings issued by the scheme of United Kingdom and Ireland, British Museum (Tring, Thetford)."@en ;
+  skos:altLabel "United Kingdom and Ireland, British Museum (Tring, Thetford)"@en ;
+  skos:altLabel "United Kingdom and Ireland, British Museum (Tring, Thetford)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBW> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "GBW" ;
+  skos:prefLabel "United Kingdom, WAGBI"@en ;
+  skos:definition "Rings issued by the scheme of United Kingdom, WAGBI."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "United Kingdom, WAGBI"@en ;
+  skos:altLabel "United Kingdom, WAGBI"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBY> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "GBY" ;
+  skos:prefLabel "United Kingdom, Witherby"@en ;
+  skos:definition "Rings issued by the scheme of United Kingdom, Witherby."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "United Kingdom, Witherby"@en ;
+  skos:altLabel "United Kingdom, Witherby"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GET> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "GET" ;
+  skos:prefLabel "Georgia, Tbilisi"@en ;
+  skos:definition "Rings issued by the scheme of Georgia, Tbilisi."@en ;
+  skos:altLabel "Georgia, Tbilisi"@en ;
+  skos:altLabel "Georgia, Tbilisi"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GHL> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "GHL" ;
+  skos:prefLabel "Ghana, Legon"@en ;
+  skos:definition "Rings issued by the scheme of Ghana, Legon."@en ;
+  skos:altLabel "Ghana, Legon"@en ;
+  skos:altLabel "Ghana, Legon"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GPN> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "GPN" ;
+  skos:prefLabel "Kenya, Nairobi"@en ;
+  skos:definition "Rings issued by the scheme of Kenya, Nairobi."@en ;
+  skos:altLabel "Kenya, Nairobi"@en ;
+  skos:altLabel "Kenya, Nairobi"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GRA> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "GRA" ;
+  skos:prefLabel "Greece, Athens"@en ;
+  skos:definition "Rings issued by the scheme of Greece, Athens."@en ;
+  skos:altLabel "Greece, Athens"@en ;
+  skos:altLabel "Greece, Athens"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HES> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "HES" ;
+  skos:prefLabel "Switzerland, Sempach"@en ;
+  skos:definition "Rings issued by the scheme of Switzerland, Sempach."@en ;
+  skos:altLabel "Switzerland, Sempach"@en ;
+  skos:altLabel "Switzerland, Sempach"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HGB> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "HGB" ;
+  skos:prefLabel "Hungary, Budapest"@en ;
+  skos:definition "Rings issued by the scheme of Hungary, Budapest."@en ;
+  skos:scopeNote "Active from 1951."@en ;
+  skos:altLabel "Hungary, Budapest"@en ;
+  skos:altLabel "Hungary, Budapest"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HGK> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "HGK" ;
+  skos:prefLabel "Hungary, Budapest (1908–1950)"@en ;
+  skos:definition "Rings issued by the scheme of Hungary, Budapest (1908–1950)."@en ;
+  skos:scopeNote "No longer active. Active 1908 - 1950."@en ;
+  skos:altLabel "Hungary, Budapest (1908–1950)"@en ;
+  skos:altLabel "Hungary, Budapest (1908–1950)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HGM> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "HGM" ;
+  skos:prefLabel "Hungary, Budapest Natural History Museum"@en ;
+  skos:definition "Rings issued by the scheme of Hungary, Budapest Natural History Museum."@en ;
+  skos:scopeNote "No longer active. Active 1950 - 1956."@en ;
+  skos:altLabel "Hungary, Budapest Natural History Museum"@en ;
+  skos:altLabel "Hungary, Budapest Natural History Museum"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HGX> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "HGX" ;
+  skos:prefLabel "Hungary, Budapest private scheme"@en ;
+  skos:definition "Rings issued by the scheme of Hungary, Budapest private scheme."@en ;
+  skos:scopeNote "No longer active. Private scheme."@en ;
+  skos:altLabel "Hungary, Budapest private scheme"@en ;
+  skos:altLabel "Hungary, Budapest private scheme"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HRZ> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "HRZ" ;
+  skos:prefLabel "Croatia, Zagreb"@en ;
+  skos:definition "Rings issued by the scheme of Croatia, Zagreb."@en ;
+  skos:altLabel "Croatia, Zagreb"@en ;
+  skos:altLabel "Croatia, Zagreb"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAA> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "IAA" ;
+  skos:prefLabel "Italy, Ancona"@en ;
+  skos:definition "Rings issued by the scheme of Italy, Ancona."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Italy, Ancona"@en ;
+  skos:altLabel "Italy, Ancona"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAB> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "IAB" ;
+  skos:prefLabel "Italy, Bologna (Ozzano)"@en ;
+  skos:definition "Rings issued by the scheme of Italy, Bologna (Ozzano)."@en ;
+  skos:altLabel "Italy, Bologna (Ozzano)"@en ;
+  skos:altLabel "Italy, Bologna (Ozzano)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAF> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "IAF" ;
+  skos:prefLabel "Italy, Friuli Venezia Giulia"@en ;
+  skos:definition "Rings issued by the scheme of Italy, Friuli Venezia Giulia."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Italy, Friuli Venezia Giulia"@en ;
+  skos:altLabel "Italy, Friuli Venezia Giulia"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAG> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "IAG" ;
+  skos:prefLabel "Italy, Genoa"@en ;
+  skos:definition "Rings issued by the scheme of Italy, Genoa."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Italy, Genoa"@en ;
+  skos:altLabel "Italy, Genoa"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAL> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "IAL" ;
+  skos:prefLabel "Italy, Sicily"@en ;
+  skos:definition "Rings issued by the scheme of Italy, Sicily."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Italy, Sicily"@en ;
+  skos:altLabel "Italy, Sicily"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAM> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "IAM" ;
+  skos:prefLabel "Italy, Mesola"@en ;
+  skos:definition "Rings issued by the scheme of Italy, Mesola."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Italy, Mesola"@en ;
+  skos:altLabel "Italy, Mesola"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAO> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "IAO" ;
+  skos:prefLabel "Italy, Sardinia"@en ;
+  skos:definition "Rings issued by the scheme of Italy, Sardinia."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Italy, Sardinia"@en ;
+  skos:altLabel "Italy, Sardinia"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAR> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "IAR" ;
+  skos:prefLabel "Italy, Rome (Castelfusano)"@en ;
+  skos:definition "Rings issued by the scheme of Italy, Rome (Castelfusano)."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Italy, Rome (Castelfusano)"@en ;
+  skos:altLabel "Italy, Rome (Castelfusano)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAV> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "IAV" ;
+  skos:prefLabel "Italy, Lake Garda"@en ;
+  skos:definition "Rings issued by the scheme of Italy, Lake Garda."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Italy, Lake Garda"@en ;
+  skos:altLabel "Italy, Lake Garda"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAY> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "IAY" ;
+  skos:prefLabel "Italy, Pisa"@en ;
+  skos:definition "Rings issued by the scheme of Italy, Pisa."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Italy, Pisa"@en ;
+  skos:altLabel "Italy, Pisa"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ILJ> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ILJ" ;
+  skos:prefLabel "Israel, Hebrew University Jerusalem"@en ;
+  skos:definition "Rings issued by the scheme of Israel, Hebrew University Jerusalem."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Israel, Hebrew University Jerusalem"@en ;
+  skos:altLabel "Israel, Hebrew University Jerusalem"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ILT> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ILT" ;
+  skos:prefLabel "Israel, Tel Aviv University"@en ;
+  skos:definition "Rings issued by the scheme of Israel, Tel Aviv University."@en ;
+  skos:altLabel "Israel, Tel Aviv University"@en ;
+  skos:altLabel "Israel, Tel Aviv University"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/INB> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "INB" ;
+  skos:prefLabel "India, Mumbai"@en ;
+  skos:definition "Rings issued by the scheme of India, Mumbai."@en ;
+  skos:altLabel "India, Mumbai"@en ;
+  skos:altLabel "India, Mumbai"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IPT> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "IPT" ;
+  skos:prefLabel "Iran, Tehran"@en ;
+  skos:definition "Rings issued by the scheme of Iran, Tehran."@en ;
+  skos:altLabel "Iran, Tehran"@en ;
+  skos:altLabel "Iran, Tehran"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IQB> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "IQB" ;
+  skos:prefLabel "Iraq, Baghdad University"@en ;
+  skos:definition "Rings issued by the scheme of Iraq, Baghdad University."@en ;
+  skos:altLabel "Iraq, Baghdad University"@en ;
+  skos:altLabel "Iraq, Baghdad University"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ISR> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ISR" ;
+  skos:prefLabel "Iceland, Reykjavik"@en ;
+  skos:definition "Rings issued by the scheme of Iceland, Reykjavik."@en ;
+  skos:altLabel "Iceland, Reykjavik"@en ;
+  skos:altLabel "Iceland, Reykjavik"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/JHY> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "JHY" ;
+  skos:prefLabel "Japan, Yamashina Institute for Ornithology"@en ;
+  skos:definition "Rings issued by the scheme of Japan, Yamashina Institute for Ornithology."@en ;
+  skos:altLabel "Japan, Yamashina Institute for Ornithology"@en ;
+  skos:altLabel "Japan, Yamashina Institute for Ornithology"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/JOZ> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "JOZ" ;
+  skos:prefLabel "Jordan, Zarqa"@en ;
+  skos:definition "Rings issued by the scheme of Jordan, Zarqa."@en ;
+  skos:altLabel "Jordan, Zarqa"@en ;
+  skos:altLabel "Jordan, Zarqa"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/JRD> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "JRD" ;
+  skos:prefLabel "United Arab Emirates, Dubai"@en ;
+  skos:definition "Rings issued by the scheme of United Arab Emirates, Dubai."@en ;
+  skos:altLabel "United Arab Emirates, Dubai"@en ;
+  skos:altLabel "United Arab Emirates, Dubai"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/KZA> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "KZA" ;
+  skos:prefLabel "Kazakhstan, Almaty"@en ;
+  skos:definition "Rings issued by the scheme of Kazakhstan, Almaty."@en ;
+  skos:altLabel "Kazakhstan, Almaty"@en ;
+  skos:altLabel "Kazakhstan, Almaty"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/LEB> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "LEB" ;
+  skos:prefLabel "Lebanon, Beirut"@en ;
+  skos:definition "Rings issued by the scheme of Lebanon, Beirut."@en ;
+  skos:scopeNote "Rings marked LIBAN."@en ;
+  skos:altLabel "Lebanon, Beirut"@en ;
+  skos:altLabel "Lebanon, Beirut"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/LID> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "LID" ;
+  skos:prefLabel "Lithuania, Kaunas (LID)"@en ;
+  skos:definition "Rings issued by the scheme of Lithuania, Kaunas (LID)."@en ;
+  skos:scopeNote "Duplicated rings."@en ;
+  skos:altLabel "Lithuania, Kaunas (LID)"@en ;
+  skos:altLabel "Lithuania, Kaunas (LID)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/LIK> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "LIK" ;
+  skos:prefLabel "Lithuania, Kaunas Zoological Museum"@en ;
+  skos:definition "Rings issued by the scheme of Lithuania, Kaunas Zoological Museum."@en ;
+  skos:altLabel "Lithuania, Kaunas Zoological Museum"@en ;
+  skos:altLabel "Lithuania, Kaunas Zoological Museum"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/LIU> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "LIU" ;
+  skos:prefLabel "Lithuania, Kaunas University"@en ;
+  skos:definition "Rings issued by the scheme of Lithuania, Kaunas University."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Lithuania, Kaunas University"@en ;
+  skos:altLabel "Lithuania, Kaunas University"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/LVR> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "LVR" ;
+  skos:prefLabel "Latvia, Riga"@en ;
+  skos:definition "Rings issued by the scheme of Latvia, Riga."@en ;
+  skos:altLabel "Latvia, Riga"@en ;
+  skos:altLabel "Latvia, Riga"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/MAR> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "MAR" ;
+  skos:prefLabel "Morocco, Rabat"@en ;
+  skos:definition "Rings issued by the scheme of Morocco, Rabat."@en ;
+  skos:altLabel "Morocco, Rabat"@en ;
+  skos:altLabel "Morocco, Rabat"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/MEC> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "MEC" ;
+  skos:prefLabel "Montenegro, Podgorica (NHM)"@en ;
+  skos:definition "Rings issued by the scheme of Montenegro, Podgorica (NHM)."@en ;
+  skos:scopeNote "NHM rings."@en ;
+  skos:altLabel "Montenegro, Podgorica (NHM)"@en ;
+  skos:altLabel "Montenegro, Podgorica (NHM)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/MEP> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "MEP" ;
+  skos:prefLabel "Montenegro, Podgorica (CZIP)"@en ;
+  skos:definition "Rings issued by the scheme of Montenegro, Podgorica (CZIP)."@en ;
+  skos:scopeNote "CZIP rings."@en ;
+  skos:altLabel "Montenegro, Podgorica (CZIP)"@en ;
+  skos:altLabel "Montenegro, Podgorica (CZIP)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/MKS> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "MKS" ;
+  skos:prefLabel "North Macedonia, Skopje"@en ;
+  skos:definition "Rings issued by the scheme of North Macedonia, Skopje."@en ;
+  skos:altLabel "North Macedonia, Skopje"@en ;
+  skos:altLabel "North Macedonia, Skopje"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/MLV> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "MLV" ;
+  skos:prefLabel "Malta, Valletta"@en ;
+  skos:definition "Rings issued by the scheme of Malta, Valletta."@en ;
+  skos:altLabel "Malta, Valletta"@en ;
+  skos:altLabel "Malta, Valletta"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NAW> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "NAW" ;
+  skos:prefLabel "USA and Canada, Washington"@en ;
+  skos:definition "Rings issued by the scheme of USA and Canada, Washington."@en ;
+  skos:altLabel "USA and Canada, Washington"@en ;
+  skos:altLabel "USA and Canada, Washington"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NLA> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "NLA" ;
+  skos:prefLabel "Netherlands, Arnhem"@en ;
+  skos:definition "Rings issued by the scheme of Netherlands, Arnhem."@en ;
+  skos:altLabel "Netherlands, Arnhem"@en ;
+  skos:altLabel "Netherlands, Arnhem"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NLL> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "NLL" ;
+  skos:prefLabel "Netherlands, Leiden"@en ;
+  skos:definition "Rings issued by the scheme of Netherlands, Leiden."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Netherlands, Leiden"@en ;
+  skos:altLabel "Netherlands, Leiden"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NMX> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "NMX" ;
+  skos:prefLabel "Mauritania, WTBIRDS.ORG"@en ;
+  skos:definition "Rings issued by the scheme of Mauritania, WTBIRDS.ORG."@en ;
+  skos:scopeNote "Rings: WTBIRDS.ORG."@en ;
+  skos:altLabel "Mauritania, WTBIRDS.ORG"@en ;
+  skos:altLabel "Mauritania, WTBIRDS.ORG"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOA> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "NOA" ;
+  skos:prefLabel "Norway, Ås"@en ;
+  skos:definition "Rings issued by the scheme of Norway, Ås."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Norway, Ås"@en ;
+  skos:altLabel "Norway, Ås"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOK> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "NOK" ;
+  skos:prefLabel "Norway, Zoological Museum Kristiania"@en ;
+  skos:definition "Rings issued by the scheme of Norway, Zoological Museum Kristiania."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Norway, Zoological Museum Kristiania"@en ;
+  skos:altLabel "Norway, Zoological Museum Kristiania"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOO> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "NOO" ;
+  skos:prefLabel "Norway, Zoological Museum Oslo"@en ;
+  skos:definition "Rings issued by the scheme of Norway, Zoological Museum Oslo."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Norway, Zoological Museum Oslo"@en ;
+  skos:altLabel "Norway, Zoological Museum Oslo"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOS> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "NOS" ;
+  skos:prefLabel "Norway, Stavanger Museum"@en ;
+  skos:definition "Rings issued by the scheme of Norway, Stavanger Museum."@en ;
+  skos:altLabel "Norway, Stavanger Museum"@en ;
+  skos:altLabel "Norway, Stavanger Museum"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOT> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "NOT" ;
+  skos:prefLabel "Norway, Tromsø Museum"@en ;
+  skos:definition "Rings issued by the scheme of Norway, Tromsø Museum."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Norway, Tromsø Museum"@en ;
+  skos:altLabel "Norway, Tromsø Museum"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOU> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "NOU" ;
+  skos:prefLabel "Norway, Oslo University"@en ;
+  skos:definition "Rings issued by the scheme of Norway, Oslo University."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Norway, Oslo University"@en ;
+  skos:altLabel "Norway, Oslo University"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NVJ> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "NVJ" ;
+  skos:prefLabel "Nigeria, Jos"@en ;
+  skos:definition "Rings issued by the scheme of Nigeria, Jos."@en ;
+  skos:altLabel "Nigeria, Jos"@en ;
+  skos:altLabel "Nigeria, Jos"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/PLG> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "PLG" ;
+  skos:prefLabel "Poland, Gdansk"@en ;
+  skos:definition "Rings issued by the scheme of Poland, Gdansk."@en ;
+  skos:altLabel "Poland, Gdansk"@en ;
+  skos:altLabel "Poland, Gdansk"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/PLT> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "PLT" ;
+  skos:prefLabel "Poland, Tschammendorf"@en ;
+  skos:definition "Rings issued by the scheme of Poland, Tschammendorf."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Poland, Tschammendorf"@en ;
+  skos:altLabel "Poland, Tschammendorf"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/PLW> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "PLW" ;
+  skos:prefLabel "Poland, Wolin"@en ;
+  skos:definition "Rings issued by the scheme of Poland, Wolin."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Poland, Wolin"@en ;
+  skos:altLabel "Poland, Wolin"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/PNL> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "PNL" ;
+  skos:prefLabel "Pakistan, Lahore"@en ;
+  skos:definition "Rings issued by the scheme of Pakistan, Lahore."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Pakistan, Lahore"@en ;
+  skos:altLabel "Pakistan, Lahore"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/POL> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "POL" ;
+  skos:prefLabel "Portugal, Lisbon"@en ;
+  skos:definition "Rings issued by the scheme of Portugal, Lisbon."@en ;
+  skos:altLabel "Portugal, Lisbon"@en ;
+  skos:altLabel "Portugal, Lisbon"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/POP> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "POP" ;
+  skos:prefLabel "Portugal, Porto"@en ;
+  skos:definition "Rings issued by the scheme of Portugal, Porto."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Portugal, Porto"@en ;
+  skos:altLabel "Portugal, Porto"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/PSJ> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "PSJ" ;
+  skos:prefLabel "Palestine, Jericho"@en ;
+  skos:definition "Rings issued by the scheme of Palestine, Jericho."@en ;
+  skos:altLabel "Palestine, Jericho"@en ;
+  skos:altLabel "Palestine, Jericho"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ROB> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ROB" ;
+  skos:prefLabel "Romania, Bucharest"@en ;
+  skos:definition "Rings issued by the scheme of Romania, Bucharest."@en ;
+  skos:altLabel "Romania, Bucharest"@en ;
+  skos:altLabel "Romania, Bucharest"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ROO> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ROO" ;
+  skos:prefLabel "Romania, Oradea"@en ;
+  skos:definition "Rings issued by the scheme of Romania, Oradea."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Romania, Oradea"@en ;
+  skos:altLabel "Romania, Oradea"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ROS> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ROS" ;
+  skos:prefLabel "Romania, Sibiu"@en ;
+  skos:definition "Rings issued by the scheme of Romania, Sibiu."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Romania, Sibiu"@en ;
+  skos:altLabel "Romania, Sibiu"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/RSB> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "RSB" ;
+  skos:prefLabel "Serbia, Belgrade"@en ;
+  skos:definition "Rings issued by the scheme of Serbia, Belgrade."@en ;
+  skos:altLabel "Serbia, Belgrade"@en ;
+  skos:altLabel "Serbia, Belgrade"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/RUM> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "RUM" ;
+  skos:prefLabel "Russia, Moscow"@en ;
+  skos:definition "Rings issued by the scheme of Russia, Moscow."@en ;
+  skos:altLabel "Russia, Moscow"@en ;
+  skos:altLabel "Russia, Moscow"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/RUP> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "RUP" ;
+  skos:prefLabel "Russia, St Petersburg"@en ;
+  skos:definition "Rings issued by the scheme of Russia, St Petersburg."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Russia, St Petersburg"@en ;
+  skos:altLabel "Russia, St Petersburg"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SFH> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SFH" ;
+  skos:prefLabel "Finland, Helsinki Museum"@en ;
+  skos:definition "Rings issued by the scheme of Finland, Helsinki Museum."@en ;
+  skos:altLabel "Finland, Helsinki Museum"@en ;
+  skos:altLabel "Finland, Helsinki Museum"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SFP> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SFP" ;
+  skos:prefLabel "Finland, Helsingfors (SFP)"@en ;
+  skos:definition "Rings issued by the scheme of Finland, Helsingfors (SFP)."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Finland, Helsingfors (SFP)"@en ;
+  skos:altLabel "Finland, Helsingfors (SFP)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SFR> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SFR" ;
+  skos:prefLabel "Finland, Helsinki Riista"@en ;
+  skos:definition "Rings issued by the scheme of Finland, Helsinki Riista."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Finland, Helsinki Riista"@en ;
+  skos:altLabel "Finland, Helsinki Riista"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SJA> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SJA" ;
+  skos:prefLabel "Venezuela, Ara Macao Venezuela"@en ;
+  skos:definition "Rings issued by the scheme of Venezuela, Ara Macao Venezuela."@en ;
+  skos:altLabel "Venezuela, Ara Macao Venezuela"@en ;
+  skos:altLabel "Venezuela, Ara Macao Venezuela"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SJB> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SJB" ;
+  skos:prefLabel "Venezuela, Barquisimeto"@en ;
+  skos:definition "Rings issued by the scheme of Venezuela, Barquisimeto."@en ;
+  skos:altLabel "Venezuela, Barquisimeto"@en ;
+  skos:altLabel "Venezuela, Barquisimeto"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SJS> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SJS" ;
+  skos:prefLabel "Venezuela, Sociedad Conservacionista Audubon de Venezuela"@en ;
+  skos:definition "Rings issued by the scheme of Venezuela, Sociedad Conservacionista Audubon de Venezuela."@en ;
+  skos:altLabel "Venezuela, Sociedad Conservacionista Audubon de Venezuela"@en ;
+  skos:altLabel "Venezuela, Sociedad Conservacionista Audubon de Venezuela"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SKB> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SKB" ;
+  skos:prefLabel "Slovakia, Bratislava"@en ;
+  skos:definition "Rings issued by the scheme of Slovakia, Bratislava."@en ;
+  skos:altLabel "Slovakia, Bratislava"@en ;
+  skos:altLabel "Slovakia, Bratislava"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SLL> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SLL" ;
+  skos:prefLabel "Slovenia, Ljubljana"@en ;
+  skos:definition "Rings issued by the scheme of Slovenia, Ljubljana."@en ;
+  skos:altLabel "Slovenia, Ljubljana"@en ;
+  skos:altLabel "Slovenia, Ljubljana"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SUE> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SUE" ;
+  skos:prefLabel "USSR, Matsalu and Tartu"@en ;
+  skos:definition "Rings issued by the scheme of USSR, Matsalu and Tartu."@en ;
+  skos:scopeNote "No longer active. Now ETM."@en ;
+  skos:altLabel "USSR, Matsalu and Tartu"@en ;
+  skos:altLabel "USSR, Matsalu and Tartu"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SUK> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SUK" ;
+  skos:prefLabel "USSR, Kaunas"@en ;
+  skos:definition "Rings issued by the scheme of USSR, Kaunas."@en ;
+  skos:scopeNote "No longer active. Now LIK."@en ;
+  skos:altLabel "USSR, Kaunas"@en ;
+  skos:altLabel "USSR, Kaunas"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SUL> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SUL" ;
+  skos:prefLabel "USSR, Leningrad"@en ;
+  skos:definition "Rings issued by the scheme of USSR, Leningrad."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "USSR, Leningrad"@en ;
+  skos:altLabel "USSR, Leningrad"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SUM> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SUM" ;
+  skos:prefLabel "USSR, Moscow"@en ;
+  skos:definition "Rings issued by the scheme of USSR, Moscow."@en ;
+  skos:scopeNote "No longer active. Now RUM."@en ;
+  skos:altLabel "USSR, Moscow"@en ;
+  skos:altLabel "USSR, Moscow"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SUR> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SUR" ;
+  skos:prefLabel "USSR, Riga"@en ;
+  skos:definition "Rings issued by the scheme of USSR, Riga."@en ;
+  skos:scopeNote "No longer active. Now LVR."@en ;
+  skos:altLabel "USSR, Riga"@en ;
+  skos:altLabel "USSR, Riga"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVG> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SVG" ;
+  skos:prefLabel "Sweden, Gothenburg"@en ;
+  skos:definition "Rings issued by the scheme of Sweden, Gothenburg."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Sweden, Gothenburg"@en ;
+  skos:altLabel "Sweden, Gothenburg"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVJ> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SVJ" ;
+  skos:prefLabel "Sweden, Stockholm Jäger"@en ;
+  skos:definition "Rings issued by the scheme of Sweden, Stockholm Jäger."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Sweden, Stockholm Jäger"@en ;
+  skos:altLabel "Sweden, Stockholm Jäger"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVL> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SVL" ;
+  skos:prefLabel "Sweden, Olov Larsson"@en ;
+  skos:definition "Rings issued by the scheme of Sweden, Olov Larsson."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Sweden, Olov Larsson"@en ;
+  skos:altLabel "Sweden, Olov Larsson"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVN> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SVN" ;
+  skos:prefLabel "Sweden, Stockholm Skansen"@en ;
+  skos:definition "Rings issued by the scheme of Sweden, Stockholm Skansen."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Sweden, Stockholm Skansen"@en ;
+  skos:altLabel "Sweden, Stockholm Skansen"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVO> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SVO" ;
+  skos:prefLabel "Sweden, Stockholm Ornis"@en ;
+  skos:definition "Rings issued by the scheme of Sweden, Stockholm Ornis."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Sweden, Stockholm Ornis"@en ;
+  skos:altLabel "Sweden, Stockholm Ornis"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVR> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SVR" ;
+  skos:prefLabel "Sweden, Stockholm Museum (before 1960)"@en ;
+  skos:definition "Rings issued by the scheme of Sweden, Stockholm Museum (before 1960)."@en ;
+  skos:scopeNote "No longer active. Pre-1960."@en ;
+  skos:altLabel "Sweden, Stockholm Museum (before 1960)"@en ;
+  skos:altLabel "Sweden, Stockholm Museum (before 1960)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVS> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SVS" ;
+  skos:prefLabel "Sweden, Stockholm Museum"@en ;
+  skos:definition "Rings issued by the scheme of Sweden, Stockholm Museum."@en ;
+  skos:altLabel "Sweden, Stockholm Museum"@en ;
+  skos:altLabel "Sweden, Stockholm Museum"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVX> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "SVX" ;
+  skos:prefLabel "Sweden, Stockholm, Olov Larsson"@en ;
+  skos:definition "Rings issued by the scheme of Sweden, Stockholm, Olov Larsson."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Sweden, Stockholm, Olov Larsson"@en ;
+  skos:altLabel "Sweden, Stockholm, Olov Larsson"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/TOT> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "TOT" ;
+  skos:prefLabel "Tunisia, Tunis"@en ;
+  skos:definition "Rings issued by the scheme of Tunisia, Tunis."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Tunisia, Tunis"@en ;
+  skos:altLabel "Tunisia, Tunis"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/TUA> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "TUA" ;
+  skos:prefLabel "Turkey, Ankara"@en ;
+  skos:definition "Rings issued by the scheme of Turkey, Ankara."@en ;
+  skos:altLabel "Turkey, Ankara"@en ;
+  skos:altLabel "Turkey, Ankara"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/TXS> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "TXS" ;
+  skos:prefLabel "South Korea"@en ;
+  skos:definition "Rings issued by the scheme of South Korea."@en ;
+  skos:altLabel "South Korea"@en ;
+  skos:altLabel "South Korea"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/UKC> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "UKC" ;
+  skos:prefLabel "Ukraine, Kharkiv"@en ;
+  skos:definition "Rings issued by the scheme of Ukraine, Kharkiv."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Ukraine, Kharkiv"@en ;
+  skos:altLabel "Ukraine, Kharkiv"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/UKK> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "UKK" ;
+  skos:prefLabel "Ukraine, Kyiv"@en ;
+  skos:definition "Rings issued by the scheme of Ukraine, Kyiv."@en ;
+  skos:altLabel "Ukraine, Kyiv"@en ;
+  skos:altLabel "Ukraine, Kyiv"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/YUB> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "YUB" ;
+  skos:prefLabel "Yugoslavia, Belgrade"@en ;
+  skos:definition "Rings issued by the scheme of Yugoslavia, Belgrade."@en ;
+  skos:scopeNote "No longer active. Now RSB."@en ;
+  skos:altLabel "Yugoslavia, Belgrade"@en ;
+  skos:altLabel "Yugoslavia, Belgrade"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/YUL> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "YUL" ;
+  skos:prefLabel "Yugoslavia, Ljubljana"@en ;
+  skos:definition "Rings issued by the scheme of Yugoslavia, Ljubljana."@en ;
+  skos:scopeNote "No longer active. Now SLL."@en ;
+  skos:altLabel "Yugoslavia, Ljubljana"@en ;
+  skos:altLabel "Yugoslavia, Ljubljana"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/YUZ> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "YUZ" ;
+  skos:prefLabel "Yugoslavia, Zagreb"@en ;
+  skos:definition "Rings issued by the scheme of Yugoslavia, Zagreb."@en ;
+  skos:scopeNote "No longer active. Now HRZ."@en ;
+  skos:altLabel "Yugoslavia, Zagreb"@en ;
+  skos:altLabel "Yugoslavia, Zagreb"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ZIC> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ZIC" ;
+  skos:prefLabel "Congo (Zaire)"@en ;
+  skos:definition "Rings issued by the scheme of Congo (Zaire)."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Congo (Zaire)"@en ;
+  skos:altLabel "Congo (Zaire)"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ZMZ> a skos:Concept ;
+  skos:inScheme <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:topConceptOf <https://raphaelnussbaumer.com/euring-codes/ringing_scheme> ;
+  skos:notation "ZMZ" ;
+  skos:prefLabel "Zambia"@en ;
+  skos:definition "Rings issued by the scheme of Zambia."@en ;
+  skos:scopeNote "No longer active."@en ;
+  skos:altLabel "Zambia"@en ;
+  skos:altLabel "Zambia"@en .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/euring_2000plus> a skos:Collection ;
+  skos:prefLabel "Ringing scheme in EURING Exchange Code 2000+, version 116.1 (du Feu et al. 2016)"@en ;
+  skos:member <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/AAC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ABT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/AJW>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ALL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ARR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/AUS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/AUW>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BAB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BGS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BHS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BLB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BLC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BLN>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BYM>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CGH>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CIJ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CPB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CSB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CSL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CSP>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CXT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CYC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CYK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CZB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CZP>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DDH>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DEH>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DEN>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DER>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DEW>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DEZ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DFH>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DFR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DFS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKF>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKH>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKM>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKO>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKV>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/EGC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESA>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESE>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESF>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESI>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESM>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ETK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ETM>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ETT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/FPP>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/FRP>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/FRS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/FRV>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/FVK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBD>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBG>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBO>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBW>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBY>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GET>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GHL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GPN>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GRA>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HES>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HGB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HGK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HGM>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HGX>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HRZ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAA>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAF>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAG>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAM>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAO>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAV>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAY>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ILJ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ILT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/INB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IPT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IQB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ISR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/JHY>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/JOZ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/JRD>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/KZA>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/LEB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/LID>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/LIK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/LIU>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/LVR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/MAR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/MEC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/MEP>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/MKS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/MLV>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NAW>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NLA>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NLL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NMX>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOA>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOO>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOU>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NVJ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/PLG>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/PLT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/PLW>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/PNL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/POL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/POP>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/PSJ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ROB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ROO>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ROS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/RSB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/RUM>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/RUP>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SFH>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SFP>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SFR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SJA>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SJB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SJS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SKB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SLL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SUE>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SUK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SUL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SUM>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SUR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVG>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVJ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVN>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVO>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVX>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/TOT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/TUA>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/TXS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/UKC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/UKK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/YUB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/YUL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/YUZ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ZIC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ZMZ> .
+
+<https://raphaelnussbaumer.com/euring-codes/ringing_scheme/euring_2020> a skos:Collection ;
+  skos:prefLabel "Ringing scheme in EURING Exchange Code 2020, version 202 (13 November 2024), and its on-line code tables"@en ;
+  skos:member <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/AAC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ABT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/AJW>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ALL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ARR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/AUS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/AUW>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BAB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BGS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BHS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BLB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BLC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BLN>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/BYM>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CGH>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CIJ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CPB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CSB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CSL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CSP>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CXT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CYC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CYK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CZB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/CZP>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DDH>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DEH>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DEN>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DER>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DEW>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DEZ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DFH>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DFR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DFS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKF>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKH>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKM>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKO>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/DKV>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/EGC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESA>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESE>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESF>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESI>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESM>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ESS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ETK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ETM>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ETT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/FPP>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/FRP>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/FRS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/FRV>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/FVK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBD>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBG>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBO>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBW>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GBY>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GET>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GHL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GPN>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/GRA>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HES>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HGB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HGK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HGM>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HGX>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/HRZ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAA>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAF>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAG>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAM>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAO>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAV>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IAY>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ILJ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ILT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/INB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IPT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/IQB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ISR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/JHY>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/JOZ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/JRD>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/KZA>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/LEB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/LID>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/LIK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/LIU>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/LVR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/MAR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/MEC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/MEP>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/MKS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/MLV>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NAW>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NLA>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NLL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NMX>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOA>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOO>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NOU>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/NVJ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/PLG>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/PLT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/PLW>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/PNL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/POL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/POP>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/PSJ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ROB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ROO>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ROS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/RSB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/RUM>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/RUP>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SFH>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SFP>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SFR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SJA>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SJB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SJS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SKB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SLL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SUE>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SUK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SUL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SUM>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SUR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVG>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVJ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVN>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVO>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVR>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/SVX>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/TOT>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/TUA>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/TXS>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/UKC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/UKK>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/YUB>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/YUL>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/YUZ>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ZIC>, <https://raphaelnussbaumer.com/euring-codes/ringing_scheme/ZMZ> .
+
 <https://raphaelnussbaumer.com/euring-codes/primary_identification_method> a skos:ConceptScheme ;
   skos:prefLabel "Primary identification method"@en ;
   skos:definition "Mark by which the bird is identified."@en ;

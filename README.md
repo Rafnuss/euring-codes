@@ -17,6 +17,7 @@ Click a table to see it.
 
 | List | EURING field |
 |---|---|
+| [Ringing scheme](codes/ringing_scheme.csv) | Ringing Scheme |
 | [Primary identification method](codes/primary_identification_method.csv) | Primary Identification Method |
 | [Metal ring information](codes/metal_ring_information.csv) | Metal Ring Information |
 | [Verification of the metal ring](codes/verification_of_metal_ring.csv) | Verification of the Metal Ring |
@@ -49,6 +50,11 @@ Click a table to see it.
 | [Primary moult score](codes/primary_moult.csv) | Primary Moult |
 | [Alula](codes/alula.csv) | Alula |
 | [Carpal covert](codes/carpal_covert.csv) | Carpal Covert |
+
+Ringing schemes come from EURING's on-line table, as copied in the
+[`euring` Python package](https://github.com/observation/euring) 26.4. Rows without a usable
+code are left out, `NAW` (listed there for the USA and for Canada) is one row, and place
+names are in English.
 
 Not here: species and place codes (EURING publishes them as files on its code page),
 fields without a code table (ring number, brood size, measurements), and translations to
