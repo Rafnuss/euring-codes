@@ -46,6 +46,70 @@
       }
     },
     {
+      "name": "ringing_scheme",
+      "path": "codes/ringing_scheme.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "note",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "accepted",
+                "deprecated",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "proposed_by",
+            "type": "string"
+          },
+          {
+            "name": "euring_2000plus",
+            "type": "string"
+          },
+          {
+            "name": "euring_2020",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ]
+      }
+    },
+    {
       "name": "primary_identification_method",
       "path": "codes/primary_identification_method.csv",
       "profile": "tabular-data-resource",
